@@ -20,8 +20,11 @@ A Changelog is available here in the wiki.
 To purchase a license for EonBot contact any of the core team members in Discord and provide them with your email address and Discord name.
 
 @EonJames #2622
+
 @DevDavid #5817
+
 @jukeBoxHero #6492
+
 
 
 
