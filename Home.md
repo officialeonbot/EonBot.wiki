@@ -9,9 +9,9 @@ We have a growing community on Discord and would be happy if you joined! https:/
 
 ### Latest Version of EonBot
 
-Bot version: v1.3.4
+* Bot version: v1.3.4
 
-GUI version: v1.3.1
+* GUI version: v1.3.1
 
 A Changelog is available here in the wiki.
 
@@ -19,11 +19,11 @@ A Changelog is available here in the wiki.
 ### How to Purchase EonBot
 To purchase a license for EonBot contact any of the core team members in Discord and provide them with your email address and Discord name.
 
-@EonJames #2622
+* @EonJames #2622
 
-@DevDavid #5817
+* @DevDavid #5817
 
-@jukeBoxHero #6492
+* @jukeBoxHero #6492
 
 
 
