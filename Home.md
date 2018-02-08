@@ -5,6 +5,7 @@ EonBot is an automated trading program, and comes with cutting-edge remote-contr
 ### EonBot Community and Support
 We have a growing community on Discord and would be happy if you joined! https://discord.gg/emUevBu
 
+ <br />
 
 ### Latest Version of EonBot
 
@@ -14,6 +15,7 @@ We have a growing community on Discord and would be happy if you joined! https:/
 
 A Changelog is available here in the wiki.
 
+ <br />
 
 ### How to Purchase EonBot
 To purchase a license for EonBot contact any of the core team members in Discord and provide them with your email address and Discord name.
