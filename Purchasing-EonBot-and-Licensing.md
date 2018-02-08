@@ -19,7 +19,9 @@ A: Bitcoin, Litecoin, and Ethereum are accepted.
 ### Q: What exchanges are supported?
 A: Currently we support Binance, Bittrex and Poloniex and ALL THREE are included with the price of a license! More exchanges are coming soon!
 
-Q: What operating systems does the bot support?
+ <br />
+
+### Q: What operating systems does the bot support?
 A: Windows, Linux and MacOS with ARM support planned soon!
 
  <br />
