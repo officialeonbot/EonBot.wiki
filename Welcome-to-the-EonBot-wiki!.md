@@ -1,5 +1,3 @@
-# Welcome to the EonBot wiki!
-
 EonBot is an automated trading program, and comes with cutting-edge remote-control tools, such as a personal Telegram bot and a desktop interface. It doesn't matter whether you are a beginner in trading, or a seasoned pro, EonBot will help you increase your profits, and keep trading even when you sleep! EonBot can currently be used in Poloniex, Bittrex and Binance. More exchanges will be released soon.
 
 
