@@ -12,7 +12,7 @@ A license grants access to all the current features and strategies, including th
  <br />
 
 ### What forms of payment do you accept?
-A: Bitcoin, Litecoin, and Ethereum are accepted.
+Bitcoin, Litecoin, and Ethereum are accepted.
 
  <br />
 
