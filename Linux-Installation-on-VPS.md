@@ -18,19 +18,19 @@ I recommend that you update your system before proceeding. You do this by enteri
 
 I prefer downloading the bot to my local machine, editing the config files (main and subconfigs) and then upload everything to the VPS once complete and for the purposes of this tutorial this is what we will do. 
 
-**Configuration settings as well as strategies are discussed in other sections of the wiki. 
+**Configuration settings as well as strategies are discussed in other sections of the wiki. **
 
-Go now to https://github.com/officialeonbot/EonBot/wiki/Bot-Configuration---Initial-Setup
+**Go now to https://github.com/officialeonbot/EonBot/wiki/Bot-Configuration---Initial-Setup**
 
-We will work on doing basic configuration of the bot. Once complete we will head back to this page in order to complete the installation.** 
+**We will work on doing basic configuration of the bot. Once complete we will head back to this page in order to complete the installation.**
 
 If you are comfortable with Linux, you can certainly download and unzip the bot directly to your system.
 
 We will now create a folder for our bot via the following series of commands:
-*_** cd ..**_
-_*** cd /var/opt**_
-_*** mkdir eon**_
-_*** cd eon**_
+* cd ..
+* cd /var/opt
+* mkdir eon
+* cd eon
 
 
 
