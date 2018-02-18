@@ -22,9 +22,10 @@ I prefer downloading the bot to my local machine, editing the config files (main
 
 **Configuration settings as well as strategies are discussed in other sections of the wiki.**
 
+**We will work on doing basic configuration of the bot. Once complete we will head back to this page in order to complete the installation.**
+
 **Go now to https://github.com/officialeonbot/EonBot/wiki/Bot-Configuration---Initial-Setup**
 
-**We will work on doing basic configuration of the bot. Once complete we will head back to this page in order to complete the installation.**
 
 If you are comfortable with Linux, you can certainly download and unzip the bot directly to your system.
 
