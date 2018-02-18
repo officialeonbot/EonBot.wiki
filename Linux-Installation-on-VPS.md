@@ -14,11 +14,13 @@ Now open a Terminal connection by clicking the command window/terminal icon. Thi
 ![](https://objects-us-west-1.dream.io/kbimages/images/24_WinSCP.png)
 
 I recommend that you update your system before proceeding. You do this by entering this command in terminal: 
-**_apt-get update_**  Install all recommended packages. 
+**_apt-get update_**  
+
+Install all recommended packages. 
 
 I prefer downloading the bot to my local machine, editing the config files (main and subconfigs) and then upload everything to the VPS once complete and for the purposes of this tutorial this is what we will do. 
 
-**Configuration settings as well as strategies are discussed in other sections of the wiki. **
+**Configuration settings as well as strategies are discussed in other sections of the wiki.**
 
 **Go now to https://github.com/officialeonbot/EonBot/wiki/Bot-Configuration---Initial-Setup**
 
