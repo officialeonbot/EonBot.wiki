@@ -1,4 +1,4 @@
-
+![](https://image.ibb.co/iiFgBS/Eon_Logo_for_Intro_v1.png)
 
 ## **Welcome to EonBot**
 
