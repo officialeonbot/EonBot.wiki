@@ -10,8 +10,8 @@ You also have the ability to turn on Loop Only Last Level. This would mean, for 
 
 Here are recommended setting for Bag Buster aka DCA from CryptoGnome which I support. These may not be optimal for every market situation and should be taken as a good starting point for review. 
 
-Buy Level = the percentage the coin has the drop in order to execute that level.
-Amount = the percentage of the coin balance that you want to purchase at that level.
+**Buy Level** = the percentage the coin has the drop in order to execute that level.
+**Amount** = the percentage of the coin balance that you want to purchase at that level.
 
 |Buy Level|Amount|
 |:-:|:-:|
@@ -21,7 +21,7 @@ Amount = the percentage of the coin balance that you want to purchase at that le
 |4.5%|100|
 |5.5%|100|
 
-Example scenario for Bag Buster based on the above settings
+**Example scenario for Bag Buster based on the above settings**
 
 As a starting point let's say the bot purchased 1 units of BTC-NEO at .012000. We have Basic set as a sell strategy at 1%
 The price falls 0.75% to 0.01191. Bag Buster Buy Level 1 has been reached and the bot will now make a buy of 1 units at the current price to double our holdings in NEO. 
