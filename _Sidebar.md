@@ -24,10 +24,10 @@
 
 ## **Trading Strategies**
 * [Ping Pong](https://github.com/defvader/EonBot/wiki/Trading-Strategies---Ping-Pong)
-* [Basic]
-* [Spark]
-* [Rollercoaster]
-* [Bollinger Band]
+* [Basic](https://github.com/defvader/EonBot/wiki/Trading-Strategies---Basic)
+* [Spark](https://github.com/defvader/EonBot/wiki/Trading-Strategies---Spark)
+* [Rollercoaster](https://github.com/defvader/EonBot/wiki/Trading-Strategies---Rollercoaster)
+* [Bollinger Band](https://github.com/defvader/EonBot/wiki/Trading-Strategies---Bollinger-Band)
 
 ## **Troubleshooting**
 * [Known Issues]
