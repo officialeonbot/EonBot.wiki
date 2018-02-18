@@ -2,6 +2,5 @@ This is the only complete list of all authorized EonBot resellers. You can apply
 
 |Discord Username |  Contact at |
 |---|---|
-|  tt |  tt |
-|tt   | tt  |
-|  tt |tt   |
+|@cryptopotluck#2010|https://discord.gg/KseCM3x|
+|@crypto_Advisor#7505|https://cryptoadvisor.shop|
