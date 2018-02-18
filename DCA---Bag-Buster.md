@@ -13,18 +13,12 @@ Here are recommended setting for Bag Buster aka DCA from CryptoGnome which I sup
 Buy Level = the percentage the coin has the drop in order to execute that level.
 Amount = the percentage of the coin balance that you want to purchase at that level.
 
-Buy Level
-Amount
-0.75
-100
-2.5
-100
-3.5
-100
-4.5
-100
-5.5
-100
+|Buy Level|Amount|
+|0.75%|100|
+|2.5%|100|
+|3.5%|100|
+|4.5%|100|
+|5.5%|100|
 
 Example scenario for Bag Buster based on the above settings
 
