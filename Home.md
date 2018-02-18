@@ -7,11 +7,14 @@ We have a growing community on Discord and would be happy if you joined! https:/
 
  <br />
 
-### Latest Version of EonBot
+### Latest Stable Version of EonBot
 
 * Bot version: v1.3.4
-
 * GUI version: v1.3.1
+
+* Bot Beta version: v1.4
+* Bot Beta version: v1.4 Beta 2
+
 
 A Changelog is available here in the wiki.
 
