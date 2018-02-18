@@ -12,7 +12,7 @@
 * [Start Here](https://github.com/defvader/EonBot/wiki/Installation---Start-Here)
 * [Supported Exchanges](https://github.com/defvader/EonBot/wiki/Supported-Exchanges)
 * [Windows](https://github.com/defvader/EonBot/wiki/Windows-Installation)
-* [Linux Desktop](https://github.com/defvader/EonBot/wiki/Linux-Desktop-Installation)
+* [Linux VPS Desktop](https://github.com/officialeonbot/EonBot/wiki/Linux-Installation-on-VPS)
 * [Linux Headless](https://github.com/defvader/EonBot/wiki/Linux-Headless-Installation)
 * [MacOS](https://github.com/defvader/EonBot/wiki/MacOS-Installation)
 * [ARM/Raspberry Pi](https://github.com/defvader/EonBot/wiki/ARM-Raspberry-Pi)
