@@ -5,3 +5,9 @@
 * [Resellers](https://github.com/defvader/EonBot/wiki/Resellers-List)
 
 ## **Installation**
+* [Windows]
+* [Linux Desktop]
+* [Linux Headless]
+* [MacOS]
+* [ARM/Raspberry Pi]
+
