@@ -1,3 +1,5 @@
+
+
 ## **Welcome to EonBot**
 
 * [Basic Info](https://github.com/defvader/EonBot/wiki)
@@ -7,10 +9,28 @@
 
 ## **Installation**
 * [Start Here](https://github.com/defvader/EonBot/wiki/Installation---Start-Here)
+* [Supported Exchanges](https://github.com/defvader/EonBot/wiki/Supported-Exchanges)
 * [Windows](https://github.com/defvader/EonBot/wiki/Windows-Installation)
 * [Linux Desktop](https://github.com/defvader/EonBot/wiki/Linux-Desktop-Installation)
 * [Linux Headless](https://github.com/defvader/EonBot/wiki/Linux-Headless-Installation)
 * [MacOS](https://github.com/defvader/EonBot/wiki/MacOS-Installation)
 * [ARM/Raspberry Pi](https://github.com/defvader/EonBot/wiki/ARM-Raspberry-Pi)
 
-## **Installation**
+## **Configuration**
+* [GUI Configuration](https://github.com/defvader/EonBot/wiki/GUI-Configuration)
+* [Bot Configuration](https://github.com/defvader/EonBot/wiki/Bot-Configuration)
+* [Telegram Setup and Usage](https://github.com/defvader/EonBot/wiki/Telegram-Setup)
+* [Remote Control Setup and Usage](https://github.com/defvader/EonBot/wiki/Remote-Control-Setup-and-Usage)
+
+## **Trading Strategies**
+* [Ping Pong](https://github.com/defvader/EonBot/wiki/Trading-Strategies---Ping-Pong)
+* [Basic]
+* [Spark]
+* [Rollercoaster]
+* [Bollinger Band]
+
+## **Troubleshooting**
+* [Known Issues]
+* [Common Errors]
+
+## **Troubleshooting**
