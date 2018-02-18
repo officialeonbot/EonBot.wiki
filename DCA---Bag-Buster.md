@@ -14,6 +14,7 @@ Buy Level = the percentage the coin has the drop in order to execute that level.
 Amount = the percentage of the coin balance that you want to purchase at that level.
 
 |Buy Level|Amount|
+|:-:|:-:|
 |0.75%|100|
 |2.5%|100|
 |3.5%|100|
