@@ -43,3 +43,5 @@ As a starting point let's say the bot purchased 1 units of BTC-NEO at .012000. W
 * Let’s stop here and say the price now recovers and moves up 3% (0.01139359 up to 0.01173539). 0.01173539 is 1.17% above our average bought price. Since our sell strategy is Basic at 1% our bot will now look to sell these coins at a profit. With trends turned on, the bot can look to drive the price even higher if it is in an upswing.
 
 You can now see how powerful DCA Bag Buster can be if used properly. Again, many professional traders use this as a primary trading method. For high-volume coins that have a history of price swings this can be a near-foolproof way of scaling into profitable trades. As you can also see from the example this method requires significant patience and capital to execute it successfully.
+
+For further education: https://www.investopedia.com/terms/d/dollarcostaveraging.asp
