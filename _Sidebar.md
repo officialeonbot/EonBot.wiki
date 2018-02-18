@@ -28,6 +28,7 @@
 * [Spark](https://github.com/defvader/EonBot/wiki/Trading-Strategies---Spark)
 * [Rollercoaster](https://github.com/defvader/EonBot/wiki/Trading-Strategies---Rollercoaster)
 * [Bollinger Band](https://github.com/defvader/EonBot/wiki/Trading-Strategies---Bollinger-Band)
+* [DCA - Bag Buster](https://github.com/defvader/EonBot/wiki/DCA---Bag-Buster)
 
 ## **Troubleshooting**
 * [Known Issues]
