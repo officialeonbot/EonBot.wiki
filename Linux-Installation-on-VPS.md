@@ -18,6 +18,8 @@ I recommend that you update your system before proceeding. You do this by enteri
 
 Install all recommended packages. 
 
+Next we will uninstall unzip which we will use later to unzip or bot files. Execute the following command in Terminal:
+_**sudo apt-get install unzip**_
 
 
 Let's now switch from Terminal to your Linux VPS desktop. Your VPS should have specific instructions on how to connect to your desktop via VNC. Login to your desktop via the username/password assigned by your VPS provider. Typical username is _**root**_ and then an assigned password.
@@ -33,6 +35,7 @@ Once you are logged into the desktop, we will download the bot files. Ubuntu has
 Bot executable: https://www.dropbox.com/sh/3oa4l6gkdmg20jq/AACg6BGmCzMzOiNKPkSfGCwQa?dl=0
 
 GUI: https://www.dropbox.com/sh/djylz04pg9s9ww4/AACxJ7K4BPXeHi2AqRdQwuRca?dl=0
+
 
 
 
