@@ -1,6 +1,6 @@
 Follow the instructions below and you will be able to install EonBot on a Linux operating system (OS) based virtual private server (VPS). These instructions were prepared using Ubuntu 16.04 Desktop OS but EonBot can be installed on any other Linux OS you prefer. Some installation steps (commands) could be different on other Linux OS's.
 
-# **Minimum System Requirements: Single core processor and 512mb of ram.**
+**Minimum System Requirements: Single core processor and 512mb of ram.**
 
 # **Step 1: Connect to your VPS**
 For the purposes of this tutorial I will assume you are connecting from a Windows pc. I recommend that you use WinSCP (https://winscp.net/eng/index.php) as it has PuTTY integration, allows you access to the VPS, uploads FTP files and edit files.
