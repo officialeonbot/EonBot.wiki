@@ -19,7 +19,7 @@
 
 ## **Configuration**
 * [GUI Configuration](https://github.com/defvader/EonBot/wiki/GUI-Configuration)
-* [Bot Configuration](https://github.com/defvader/EonBot/wiki/Bot-Configuration)
+* [Bot Configuration - Initial Setup](https://github.com/officialeonbot/EonBot/wiki/Bot-Configuration---Initial-Setup)
 * [Telegram Setup and Usage](https://github.com/defvader/EonBot/wiki/Telegram-Setup)
 * [Remote Control Setup and Usage](https://github.com/defvader/EonBot/wiki/Remote-Control-Setup-and-Usage)
 
