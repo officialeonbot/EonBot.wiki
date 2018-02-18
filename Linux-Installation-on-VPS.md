@@ -1,4 +1,4 @@
-Follow the instructions below and you will be able to install EonBot on a Linux operating system (OS) based virtual private server (VPS). These instructions were prepared using Ubuntu 16.04 Desktop OS but EonBot can be installed on any other Linux OS you prefer. Some installation steps (commands) could be different on other Linux OS's.
+Follow the instructions below and you will be able to install EonBot on a Linux operating system (OS) based virtual private server (VPS). These instructions were prepared using Ubuntu 17.10 Desktop OS but EonBot can be installed on any other Linux OS you prefer. Some installation steps (commands) could be different on other Linux OS's.
 
 **Minimum System Requirements: Single core processor and 512mb of ram.**
 
@@ -18,22 +18,29 @@ I recommend that you update your system before proceeding. You do this by enteri
 
 Install all recommended packages. 
 
-I prefer downloading the bot to my local machine, editing the config files (main and subconfigs) and then upload everything to the VPS once complete and for the purposes of this tutorial this is what we will do. 
-
-**Configuration settings as well as strategies are discussed in other sections of the wiki.**
-
-**We will work on doing basic configuration of the bot. Once complete we will head back to this page in order to complete the installation.**
-
-**Go now to https://github.com/officialeonbot/EonBot/wiki/Bot-Configuration**
 
 
-If you are comfortable with Linux, you can certainly download and unzip the bot directly to your system.
+Let's now switch from Terminal to your Linux VPS desktop. Your VPS should have specific instructions on how to connect to your desktop via VNC. Login to your desktop via the username/password assigned by your VPS provider. Typical username is _**root**_ and then an assigned password.
 
-We will now create a folder for our bot via the following series of commands:
-* cd ..
-* cd /var/opt
-* mkdir eon
-* cd eon
+I use VNC Viewer for Chrome on my Windows home system. It is an addon for Chrome and is simple to install and use. 
+
+https://www.realvnc.com/en/connect/download/vnc/
+
+https://chrome.google.com/webstore/detail/vnc%C2%AE-viewer-for-google-ch/iabmpiboiopbgfabjmgeedhcmjenhbla?hl=en
+
+Once you are logged into the desktop, we will download the bot files. Ubuntu has Firefox browser installed by default. Lets open Firefox and navigate to the following links where we will download the bot executable and GUI.
+
+Bot executable: https://www.dropbox.com/sh/3oa4l6gkdmg20jq/AACg6BGmCzMzOiNKPkSfGCwQa?dl=0
+
+GUI: https://www.dropbox.com/sh/djylz04pg9s9ww4/AACxJ7K4BPXeHi2AqRdQwuRca?dl=0
+
+
+
+
+
+
+
+
 
 
 
