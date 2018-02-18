@@ -11,6 +11,7 @@ You also have the ability to turn on Loop Only Last Level. This would mean, for 
 Here are recommended setting for Bag Buster aka DCA from CryptoGnome which I support. These may not be optimal for every market situation and should be taken as a good starting point for review. 
 
 **Buy Level** = the percentage the coin has the drop in order to execute that level.
+
 **Amount** = the percentage of the coin balance that you want to purchase at that level.
 
 |Buy Level|Amount|
