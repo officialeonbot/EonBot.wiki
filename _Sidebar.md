@@ -18,8 +18,7 @@
 * [ARM/Raspberry Pi](https://github.com/defvader/EonBot/wiki/ARM-Raspberry-Pi)
 
 ## **Configuration**
-* [GUI Configuration](https://github.com/defvader/EonBot/wiki/GUI-Configuration)
-* [Bot Configuration - Initial Setup](https://github.com/officialeonbot/EonBot/wiki/Bot-Configuration---Initial-Setup)
+* [Bot Configuration](https://github.com/officialeonbot/EonBot/wiki/Bot-Configuration)
 * [Telegram Setup and Usage](https://github.com/defvader/EonBot/wiki/Telegram-Setup)
 * [Remote Control Setup and Usage](https://github.com/defvader/EonBot/wiki/Remote-Control-Setup-and-Usage)
 
