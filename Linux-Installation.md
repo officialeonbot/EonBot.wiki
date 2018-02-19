@@ -95,7 +95,11 @@ _**./eonbot-v1.4.0-beta-1-linux-amd64**_
 
 The bot is now running! It will tell us "Currency pairs are empty". This is GOOD as we have not selected any yet. We are simply looking to make sure that the bot tells us that our license and API's are valid. CONGRATULATIONS! You have a working bot.
 
-Now, lets shut down the bot and then you can begin the process of selecting currencies and strategies. Please review those sections of the wiki for further details. Go back to the Configs file where the bot executable resides, right click inside the folder, open a Terminal window, and then enter the following command to end the bot.
+Now, lets shut down the bot and then you can begin the process of selecting currencies and strategies. Please review those sections of the wiki for further details. 
+
+For examples of properly set config files see this link: https://github.com/officialeonbot/EonBot/wiki/Example-Configuration-Files
+
+Go back to the Configs file where the bot executable resides, right click inside the folder, open a Terminal window, and then enter the following command to end the bot.
 
 _**killall -9 eonbot-v1.4.0-beta-1-linux-amd64**_
 
