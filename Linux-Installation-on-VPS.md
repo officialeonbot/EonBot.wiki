@@ -56,13 +56,40 @@ We are now ready to open the gui and begin configuring the bot. We are still in 
 
 **_./EonbotDesktop-v1.4.0-beta-2-linux-x64_**
 
-Now we see the bot's gui open up. Exciting! Lets start configuring the bot.
+Now we see the bot's gui open up. Exciting! Lets start configuring the bot. We will discuss required settings area by area. Also, please SAVE YOUR FILES by pressing the Save Settings button in the upper right hand corner of the gui any time you make a change or addition. For the remainder of this tutorial I will not provide this reminder to cut down on length. **Please remember to save whenever you make changes on a page in the gui.**
 
-The first thing we see is **App Settings**. These are the settings for the gui itself and trading history. The next step is CRITICAL. Let's click on Path to Configs (under Files Location) and point it towards the configs folder. See the screenshot below.
+# **Section: APP SETTINGS**
+
+* FILES LOCATION
+Click on Path to Configs (under Files Location) and point it towards the configs folder. It is critical that we are pointing towards the correct folder. See the screenshot below.
 
 ![](https://image.ibb.co/hTeMD7/config_folder_example.jpg)
 
-As always, SAVE YOUR FILES by pressing the Save Settings button in the upper right hand corner of the gui. For the remainder of this tutorial I will not provide this reminder to cut down on length. Please remember to save whenever you make changes on a page in the gui.
+* OTHER SETTINGS
+This will populate info for the GUI's trading history and the API you enter here is for that purpose ONLY. This is not the api that will be used for trading and thus when creating this API on your exchange it just needs read only access.
+
+SELECT EXCHANGE: Select your exchange and add the associated API key and secret.
+
+REFRESH INFO DELAY: Select the interval that you want your GUI to refresh at. The lower the rate the more calls your API will make to your exchange. Please keep this in mind as some exchanges have limits on this. I have mine set to 300 (5 minutes).
+
+NOTE: As of the writing of this wiki (02/18/18) Binance's api does not send trading history and thus this feature does not work.
+
+# **Section: MAIN CONFIG EDITOR**
+
+EONBOT AUTHENTICATION: Enter your Eonbot username and password as provided by the developers when you purchased your license. Select your exchange.
+
+EXCHANGE AUTHENTICATION: Enter your API's and Secret keys for your exchange account. Please remember that these API's must have permission to trade. Under API KEYS COUNT select the number of API's you choose. There is no limit. If you are trading over 10 currency pairs it is recommended to have 6 or more API's.
+
+At this point we want to test to make sure that the basic settings and API's are all valid and set correctly. We will run the bot executable in Terminal via the following command:
+
+_**./eonbot-v1.4.0-beta-1-linux-amd64**_
+
+The bot is now running! It will tell us "Currency pairs are empty". This is GOOD as we have not selected any yet. We are simply looking to make sure that the bot tells us that our license and API's are valid. CONGRATULATIONS! You have a working bot.
+
+Now, lets shut down the bot and then you can begin the process of selecting currencies and strategies. Please review those sections of the wiki for further details. We end the process by entering the following command in Terminal:
+
+_**killall -9 eonbot-v1.4.0-beta-1-linux-amd64**_
+
 
 
 
