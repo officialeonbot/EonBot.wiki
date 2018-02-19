@@ -36,6 +36,34 @@ Bot executable: https://www.dropbox.com/sh/3oa4l6gkdmg20jq/AACg6BGmCzMzOiNKPkSfG
 
 GUI: https://www.dropbox.com/sh/djylz04pg9s9ww4/AACxJ7K4BPXeHi2AqRdQwuRca?dl=0
 
+Unzip the gui folder and drag it to the folder where you will have you bot located. Personally, I just unzip the folder and drag it to my desktop. 
+
+Next, take the bot executable and move it to the _**configs**_ folder located inside the gui folder. See the screenshot below.
+
+![](https://image.ibb.co/mE8j0n/config_exe_example.jpg)
+
+While still in the Configs folder, right click and select "Open in Terminal".
+
+Enter the following command in Terminal to make the bot executable. If you are using a newer version of the bot the name of the bot executable may be different than the example here and you need to use the name of the newer file.
+
+**_chmod +x eonbot-v1.4.0-beta-1-linux-amd64_**
+
+Now, close this Terminal window and navigate one step back to the main gui folder. Right click in this area and select "Open in Terminal". Enter the following command to make the gui executable. Do not close this Terminal window after entering in this command.
+
+**_chmod +x EonbotDesktop-v1.4.0-beta-2-linux-x64_**
+
+We are now ready to open the gui and begin configuring the bot. We are still in Terminal in the gui folder and will enter the following command.
+
+**_./EonbotDesktop-v1.4.0-beta-2-linux-x64_**
+
+Now we see the bot's gui open up. Exciting! Lets start configuring the bot.
+
+The first thing we see is **App Settings**. These are the settings for the gui itself and trading history. The next step is CRITICAL. Let's click on Path to Configs (under Files Location) and point it towards the configs folder. See the screenshot below.
+
+![](https://image.ibb.co/hTeMD7/config_folder_example.jpg)
+
+
+
 
 
 
