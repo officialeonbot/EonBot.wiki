@@ -14,7 +14,7 @@
 * [Linux Desktop](https://github.com/officialeonbot/EonBot/wiki/Linux-Installation)
 * [Linux Headless](https://github.com/defvader/EonBot/wiki/Linux-Headless-Installation)
 * [MacOS](https://github.com/defvader/EonBot/wiki/MacOS-Installation)
-* [ARM/Raspberry Pi](https://github.com/defvader/EonBot/wiki/ARM-Raspberry-Pi)
+* [ARM/Raspberry Pi](https://github.com/officialeonbot/EonBot/wiki/ARM-Raspberry-Pi-Installation)
 
 ## **Configuration**
 * [Bot Configuration](https://github.com/officialeonbot/EonBot/wiki/Bot-Configuration)
