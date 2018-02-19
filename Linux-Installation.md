@@ -1,8 +1,10 @@
-Follow the instructions below and you will be able to install EonBot on a Linux operating system (OS) based virtual private server (VPS). These instructions were prepared using Ubuntu 17.10 Desktop OS but EonBot can be installed on any other Linux OS you prefer. Some installation steps (commands) could be different on other Linux OS's.
+Follow the instructions below and you will be able to install EonBot on a Linux operating system (OS) based virtual private server (VPS). These instructions were prepared using Ubuntu 17.10 with MATE desktop but EonBot can be installed on any other Linux OS you prefer. Some installation steps (commands) could be different on other Linux OS's.
 
-**Minimum System Requirements: Single core processor and 512mb of ram.**
+If you are installing on a dedicated system, and not a VPS, simply skip the first three steps.
 
-# **Step 1: Connect to your VPS**
+**Minimum VPS System Requirements: Single core processor and 512mb of ram.**
+
+# **Step 1: Connect to your VPS via SSH**
 For the purposes of this tutorial I will assume you are connecting from a Windows pc. I recommend that you use WinSCP (https://winscp.net/eng/index.php) as it has PuTTY integration, allows you access to the VPS, uploads FTP files and edit files.
 
 Your VPS provider will have given you access information such as your IP Address, username and password. We will now setup a new connection. Enter your IP address into the Host Name field. Enter your port number in port number field. Your username is typically “root” and the root password is the one your VPS provider assigned to you. See the example screen below.
@@ -13,6 +15,8 @@ Now open a Terminal connection by clicking the command window/terminal icon. Thi
 
 ![](https://objects-us-west-1.dream.io/kbimages/images/24_WinSCP.png)
 
+# **Step 2: Update your VPS**
+
 I recommend that you update your system before proceeding. You do this by entering this command in terminal: 
 **_apt-get update_**  
 
@@ -21,6 +25,7 @@ Install all recommended packages.
 Next we will uninstall unzip which we will use later to unzip or bot files. Execute the following command in Terminal:
 _**sudo apt-get install unzip**_
 
+# **Step 3: Connect to your VPS via VNC**
 
 Let's now switch from Terminal to your Linux VPS desktop. Your VPS should have specific instructions on how to connect to your desktop via VNC. Login to your desktop via the username/password assigned by your VPS provider. Typical username is _**root**_ and then an assigned password.
 
@@ -29,6 +34,8 @@ I use VNC Viewer for Chrome on my Windows home system. It is an addon for Chrome
 https://www.realvnc.com/en/connect/download/vnc/
 
 https://chrome.google.com/webstore/detail/vnc%C2%AE-viewer-for-google-ch/iabmpiboiopbgfabjmgeedhcmjenhbla?hl=en
+
+# **Step 4: Download and setup the bot file structure**
 
 Once you are logged into the desktop, we will download the bot files. Ubuntu has Firefox browser installed by default. Lets open Firefox and navigate to the following links where we will download the bot executable and GUI.
 
@@ -58,6 +65,8 @@ We are now ready to open the gui and begin configuring the bot. We are still in 
 
 Now we see the bot's gui open up. Exciting! Lets start configuring the bot. We will discuss required settings area by area. Also, please SAVE YOUR FILES by pressing the Save Settings button in the upper right hand corner of the gui any time you make a change or addition. For the remainder of this tutorial I will not provide this reminder to cut down on length. **Please remember to save whenever you make changes on a page in the gui.**
 
+# **Step 5: Basic bot configuration**
+
 # **Section: APP SETTINGS**
 
 * FILES LOCATION
@@ -86,11 +95,19 @@ _**./eonbot-v1.4.0-beta-1-linux-amd64**_
 
 The bot is now running! It will tell us "Currency pairs are empty". This is GOOD as we have not selected any yet. We are simply looking to make sure that the bot tells us that our license and API's are valid. CONGRATULATIONS! You have a working bot.
 
-Now, lets shut down the bot and then you can begin the process of selecting currencies and strategies. Please review those sections of the wiki for further details. We end the process by entering the following command in Terminal:
+Now, lets shut down the bot and then you can begin the process of selecting currencies and strategies. Please review those sections of the wiki for further details. Go back to the Configs file where the bot executable resides, right click inside the folder, open a Terminal window, and then enter the following command to end the bot.
 
 _**killall -9 eonbot-v1.4.0-beta-1-linux-amd64**_
 
+Once you have configured currencies and strategies go back to the Configs file where the bot executable resides, right click inside the folder, open a Terminal window, and then enter the following command to start the bot.
 
+_**./eonbot-v1.4.0-beta-1-linux-amd64**_
+
+Let's spend at least a short time and watch the info we see within Terminal. The bot is now running and able to make trades. Let's ensure that we see no errors and that all strategies look correct.
+
+# **Step 6: Profit**
+
+Congratulations and I hope to see you in Lambo Land! Please reach out to us on Discord if you have any questions.
 
 
 
