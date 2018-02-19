@@ -8,6 +8,12 @@ https://github.com/officialeonbot/EonBot/wiki/Linux-Installation
 
 https://itunes.apple.com/us/app/smart-json-editor/id1268962404?mt=12
 
+Add currencies to Main Config. 
+
+Create subconfig files as needed for each pair you are trading.
+
+For reference use the following example configuration files as a guideline: https://github.com/officialeonbot/EonBot/wiki/Example-Configuration-Files
+
 # **Step 3** - Run the bot executable just as it is done in the Linux tutorial.
 
 Hope you enjoy your EonBot experience! Please join us on Discord and let us know if you have any questions.
