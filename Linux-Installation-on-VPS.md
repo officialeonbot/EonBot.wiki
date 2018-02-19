@@ -62,6 +62,8 @@ The first thing we see is **App Settings**. These are the settings for the gui i
 
 ![](https://image.ibb.co/hTeMD7/config_folder_example.jpg)
 
+As always, SAVE YOUR FILES by pressing the Save Settings button in the upper right hand corner of the gui. For the remainder of this tutorial I will not provide this reminder to cut down on length. Please remember to save whenever you make changes on a page in the gui.
+
 
 
 
