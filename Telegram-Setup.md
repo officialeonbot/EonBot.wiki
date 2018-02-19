@@ -32,6 +32,14 @@ Your Telegram bot should tell you that the bot is running. Congrats! You are now
 
 # **Here are the list of available Telegram commands.**
 
+| TG command  | Usage  |
+|:-:|:-:|
+|  /start |  Start the bot |
+| /stop  | Stop the bot  |
+| /status  |  Check to see the current operating status of the bot |
+| /notifs  |  Tells the bot to send notifications to your Telegram  |
+| /addpair base/coin  |  Adds this pair to your bot for trading (Example: /addpair BTC/NEO) |
+| /rmpair  |  Removes the pair from bot trading (Example: /rmpair BTC/NEO) |
 
 
 
