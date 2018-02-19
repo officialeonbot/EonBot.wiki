@@ -9,7 +9,6 @@
 * [Frequently Asked Questions - FAQ](https://github.com/defvader/EonBot/wiki/EonBot-FAQ)
 
 ## **Installation**
-* [Start Here](https://github.com/defvader/EonBot/wiki/Installation---Start-Here)
 * [Supported Exchanges](https://github.com/defvader/EonBot/wiki/Supported-Exchanges)
 * [Windows](https://github.com/defvader/EonBot/wiki/Windows-Installation)
 * [Linux Desktop](https://github.com/officialeonbot/EonBot/wiki/Linux-Installation)
