@@ -1,3 +1,5 @@
+When starting this process you will want to make sure the bot executable is NOT running.
+
 Open your Telegram and begin a chat with @BotFather. Use the search button in Telegram to locate @BotFather if needed.
 
 Enter the following command: **_/newbot**_
@@ -15,5 +17,22 @@ Next, enter in your Telegram username. NOTE - this NOT the username you chose in
 Paste the token into the **Telegram Bot Token** section. Never share this token with anyone.
 
 Turn **Enable Telegram Notifications** to on.
+
+Now lets return to to the chat you started with @BotFather. Click the link to open your Telegram bot (t.me/the name you selected). Press the start button.
+
+Then enter the following command in your Telegram bot chat: **/notifs ** 
+
+This command will make sure that you receive notifications via Telegram.
+
+Now,start the bot executable. You will notice in the command window/terminal that you see Telegram as enabled.
+
+Go back to your Telegram bot and enter the following command: **/status**
+
+Your Telegram bot should tell you that the bot is running. Congrats! You are now able to view and control your bot via Telegram.   
+
+# **Here are the list of available Telegram commands.**
+
+
+
 
 
