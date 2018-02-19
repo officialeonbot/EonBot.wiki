@@ -18,6 +18,7 @@
 
 ## **Configuration**
 * [Bot Configuration](https://github.com/officialeonbot/EonBot/wiki/Bot-Configuration)
+* [Example Configuration Files](https://github.com/officialeonbot/EonBot/wiki/Example-Configuration-Files)
 * [Telegram Setup and Usage](https://github.com/defvader/EonBot/wiki/Telegram-Setup)
 * [Remote Control Setup and Usage](https://github.com/defvader/EonBot/wiki/Remote-Control-Setup-and-Usage)
 
