@@ -36,25 +36,4 @@ EONBOT AUTHENTICATION: Enter your Eonbot username and password as provided by th
 
 EXCHANGE AUTHENTICATION: Enter your API's and Secret keys for your exchange account. Please remember that these API's must have permission to trade. Under API KEYS COUNT select the number of API's you choose. There is no limit. If you are trading over 10 currency pairs it is recommended to have 6 or more API's.
 
-At this point we want to test to make sure that the basic settings and API's are all valid and set correctly. We will run the bot executable in Terminal via the following command:
-
-./eonbot-v1.4.0-beta-1-linux-amd64
-
-The bot is now running! It will tell us "Currency pairs are empty". This is GOOD as we have not selected any yet. We are simply looking to make sure that the bot tells us that our license and API's are valid. CONGRATULATIONS! You have a working bot.
-
-Now, lets shut down the bot and then you can begin the process of selecting currencies and strategies. Please review those sections of the wiki for further details.
-
-For examples of properly set config files see this link: https://github.com/officialeonbot/EonBot/wiki/Example-Configuration-Files
-
-Go back to the Configs file where the bot executable resides, right click inside the folder, open a Terminal window, and then enter the following command to end the bot.
-
-killall -9 eonbot-v1.4.0-beta-1-linux-amd64
-
-Once you have configured currencies and strategies go back to the Configs file where the bot executable resides, right click inside the folder, open a Terminal window, and then enter the following command to start the bot.
-
-./eonbot-v1.4.0-beta-1-linux-amd64
-
-Let's spend at least a short time and watch the info we see within Terminal. The bot is now running and able to make trades. Let's ensure that we see no errors and that all strategies look correct.
-
-Step 6: Profit
-Congratulations and I hope to see you in Lambo Land! Please reach out to us on Discord if you have any questions.
+... WORK IN PROGRESS
