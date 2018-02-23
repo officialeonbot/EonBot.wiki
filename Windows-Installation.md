@@ -1,6 +1,4 @@
-Follow the instructions below and you will be able to install EonBot on a Windows operating system. These instructions were prepared using Windows 10. I have also tested the bot on Windows Server 2012 and 2016 with success.
-
-**Step 1**
+Follow the instructions below and you will be able to install EonBot on a Windows operating system. These instructions were prepared using Windows 10. I have also tested the bot on Windows Server 2012 and 2016 with success. Now let's get started!
 
 Download the Eonbot GUI and executable files from the links below. 
 
@@ -8,29 +6,20 @@ Bot executable: https://www.dropbox.com/sh/3oa4l6gkdmg20jq/AACg6BGmCzMzOiNKPkSfG
 
 GUI: https://www.dropbox.com/sh/djylz04pg9s9ww4/AACxJ7K4BPXeHi2AqRdQwuRca?dl=0
 
-Unzip the GUI folder and drag it to the folder where you will have you bot located. Personally, I just unzip the folder and drag it to my desktop.
+For the purpose of this tutorial I will just move the downloaded gui folder and executable to my desktop for ease of use.
 
-Next, take the bot executable and move it to the configs folder located inside the gui folder. See the screenshot below.
+Let's unzip the gui folder (EonbotDesktop-v1.4.0-beta-2-win32-x64) and drag the unzipped folder to the desktop. Then, move the executable (EonbotDesktop-v1.4.0-beta-2.exe) inside the configs folder which is inside the gui folder. This step is critical. See the screenshot below to make sure you have your executable located in the proper folder as seen here.
 
+![](https://image.ibb.co/fv0Ssc/Untitled_2.jpg)
 
+Now lets return to the main gui folder and open the GUI (EonbotDesktop-v1.4.0-beta-2).
 
-While still in the Configs folder, right click and select "Open in Terminal".
+Now we see the bot's gui open up. Exciting! Lets start configuring the bot. We will discuss required settings area by area. Also, please SAVE YOUR FILES by pressing the Save Settings button in the upper right hand corner of the gui any time you make a change or addition. For the remainder of this tutorial I will not provide this reminder to cut down on length. 
 
-Enter the following command in Terminal to make the bot executable. If you are using a newer version of the bot the name of the bot executable may be different than the example here and you need to use the name of the newer file.
+**When making changes to config files via the gui do not navigate to the next page without saving on your current page. This is critical and helps ensure that files are not duplicated and/or formatted accordingly.**
 
-chmod +x eonbot-v1.4.0-beta-1-linux-amd64
+Now let's perform basic bot configuration.
 
-Now, close this Terminal window and navigate one step back to the main gui folder. Right click in this area and select "Open in Terminal". Enter the following command to make the gui executable. Do not close this Terminal window after entering in this command.
-
-chmod +x EonbotDesktop-v1.4.0-beta-2-linux-x64
-
-We are now ready to open the gui and begin configuring the bot. We are still in Terminal in the gui folder and will enter the following command.
-
-./EonbotDesktop-v1.4.0-beta-2-linux-x64
-
-Now we see the bot's gui open up. Exciting! Lets start configuring the bot. We will discuss required settings area by area. Also, please SAVE YOUR FILES by pressing the Save Settings button in the upper right hand corner of the gui any time you make a change or addition. For the remainder of this tutorial I will not provide this reminder to cut down on length. Please remember to save whenever you make changes on a page in the gui.
-
-Step 5: Basic bot configuration
 Section: APP SETTINGS
 FILES LOCATION Click on Path to Configs (under Files Location) and point it towards the configs folder. It is critical that we are pointing towards the correct folder. See the screenshot below.
 
