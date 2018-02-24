@@ -15,7 +15,7 @@ Let's unzip the gui folder (EonbotDesktop-v1.4.0-beta-2-win32-x64) and drag the 
 
 ![](https://image.ibb.co/fv0Ssc/Untitled_2.jpg)
 
-# **Step 2: Open theGUI **
+# Step 2: Open theGUI
 
 Now lets return to the main GUI folder and open the GUI application (EonbotDesktop-v1.4.0-beta-2).
 
