@@ -36,3 +36,6 @@
 
 ## **Resources**
 * [Community Resources](https://github.com/defvader/EonBot/wiki/Community-Resources)
+
+## **Helpful Items**
+* [Linux - Creating a non-root user](oooo)
