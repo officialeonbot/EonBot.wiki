@@ -81,3 +81,24 @@ This will also have it's own section in the wiki. I highly recommend the use of 
 
 # Now you are ready to start the bot!
 
+Let's return back to our Configs folder where our executable and subconfig folders are located.
+
+![](https://image.ibb.co/doGTHc/main_config_7.jpg)
+
+Hold down the SHIFT key and then right click inside the folder. Inside the menu, select **Open command window here**.
+
+![](https://preview.ibb.co/caLcAx/how_to_start_cmd_example.jpg)
+
+Enter the exact name of your executable into the command window. If your Windows system is using Power Shell you will enter ./ prior to the executable name. For clarification here is an example...
+
+Command window: eonbot-v1.4.0-beta-3-windows-amd64.exe
+
+Power Shell: ./eonbot-v1.4.0-beta-3-windows-amd64.exe
+
+![](https://image.ibb.co/mWxhAx/cmd_window_example.jpg)
+
+**Then press enter and PROFIT!**
+
+Take a quick moment, at the very least, to review the data you see in the command window and confirm there are no issues. 
+
+Thank you for reading and we'll see you in Lambo Land!
