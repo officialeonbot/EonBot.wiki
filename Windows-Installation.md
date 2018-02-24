@@ -23,7 +23,7 @@ Now we see the bot's gui open up. Exciting! Lets start configuring the bot. We w
 
 **When making changes to config files via the GUI do not navigate to the next page without saving on your current page. This is critical and helps ensure that files are not duplicated and/or formatted accordingly.**
 
-**Step 3: Bot Configuration**
+# Step 3: Bot Configuration
 
 **NOTE: The settings you see in the screenshots below are my personal settings including strategies. These are not "official settings". Eonbot is a versatile tool that can be configured in any variety of ways that you choose.**
 
