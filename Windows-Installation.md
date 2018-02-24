@@ -1,7 +1,7 @@
 Follow the instructions below and you will be able to install EonBot on a Windows operating system. These instructions were prepared using Windows 10. I have also tested the bot on Windows Server 2012 and 2016 with success. Now let's get started!
 
 
-**Step 1: Download EonBot **
+**Step 1: Download EonBot**
 
 Download the Eonbot GUI and executable files from the links below.
 
