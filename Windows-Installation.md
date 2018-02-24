@@ -20,20 +20,27 @@ Now we see the bot's gui open up. Exciting! Lets start configuring the bot. We w
 
 Now let's perform basic bot configuration.
 
-Section: APP SETTINGS
-FILES LOCATION Click on Path to Configs (under Files Location) and point it towards the configs folder. It is critical that we are pointing towards the correct folder. See the screenshot below.
+**SECTION: APP SETTINGS**
 
+FILES LOCATION Click on Path to Configs (under Files Location) and point it towards the configs folder. It is critical that we are pointing towards the correct folder.
+
+![](https://image.ibb.co/jCJQfx/GUI_APP_SETTINGS.jpg)
 
 OTHER SETTINGS This will populate info for the GUI's trading history and the API you enter here is for that purpose ONLY. This is not the api that will be used for trading and thus when creating this API on your exchange it just needs read only access.
+
+
+
 SELECT EXCHANGE: Select your exchange and add the associated API key and secret.
 
 REFRESH INFO DELAY: Select the interval that you want your GUI to refresh at. The lower the rate the more calls your API will make to your exchange. Please keep this in mind as some exchanges have limits on this. I have mine set to 300 (5 minutes).
 
-NOTE: As of the writing of this wiki (02/18/18) Binance's api does not send trading history and thus this feature does not work.
+NOTE: As of the writing of this wiki (02/18/18) Binance's api does not send trading history and thus this feature does not work with Binance. We expect a solution soon.
 
-Section: MAIN CONFIG EDITOR
+**SECTION: MAIN CONFIG EDITOR**
+
 EONBOT AUTHENTICATION: Enter your Eonbot username and password as provided by the developers when you purchased your license. Select your exchange.
 
 EXCHANGE AUTHENTICATION: Enter your API's and Secret keys for your exchange account. Please remember that these API's must have permission to trade. Under API KEYS COUNT select the number of API's you choose. There is no limit. If you are trading over 10 currency pairs it is recommended to have 6 or more API's.
+
 
 ... WORK IN PROGRESS
