@@ -15,7 +15,7 @@ Let's unzip the gui folder (EonbotDesktop-v1.4.0-beta-2-win32-x64) and drag the 
 
 ![](https://image.ibb.co/fv0Ssc/Untitled_2.jpg)
 
-# Step 2: Open theGUI
+# Step 2: Open the GUI
 
 Now lets return to the main GUI folder and open the GUI application (EonbotDesktop-v1.4.0-beta-2).
 
@@ -84,7 +84,7 @@ This will also have it's own section in the wiki. I highly recommend the use of 
 
 ![](https://image.ibb.co/doGTHc/main_config_7.jpg)
 
-# Now you are ready to start the bot!
+# Step 4: Start EonBot
 
 Let's return back to our Configs folder where our executable and subconfig folders are located.
 
@@ -102,7 +102,7 @@ Power Shell: ./eonbot-v1.4.0-beta-3-windows-amd64.exe
 
 ![](https://image.ibb.co/mWxhAx/cmd_window_example.jpg)
 
-# **Step 4: Profit!**
+# Step 5: Profit!
 
 Take a quick moment, at the very least, to review the data you see in the command window and confirm there are no issues. 
 
