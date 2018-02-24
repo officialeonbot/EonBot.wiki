@@ -125,11 +125,8 @@ SUB CONFIGS - DCA: The DCA settings for an individual pair. See the DCA explanat
 This will also have it's own section in the wiki. I highly recommend the use of Telegram so that you are able to monitor and make changes when you are mobile.
 
 ![](https://image.ibb.co/doGTHc/main_config_7.jpg)
+
 For examples of properly set config files see this link: https://github.com/officialeonbot/EonBot/wiki/Example-Configuration-Files
-
-Go back to the Configs file where the bot executable resides, right click inside the folder, open a Terminal window, and then enter the following command to end the bot.
-
-_**killall -9 eonbot-v1.4.0-beta-1-linux-amd64**_
 
 Once you have configured currencies and strategies go back to the Configs file where the bot executable resides, right click inside the folder, open a Terminal window, and then enter the following command to start the bot.
 
@@ -137,7 +134,7 @@ _**./eonbot-v1.4.0-beta-1-linux-amd64**_
 
 Let's spend at least a short time and watch the info we see within Terminal. The bot is now running and able to make trades. Let's ensure that we see no errors and that all strategies look correct.
 
-# **Step 6: Profit**
+# **Next Step: Profit**
 
 Congratulations and I hope to see you in Lambo Land! Please reach out to us on Discord if you have any questions.
 
