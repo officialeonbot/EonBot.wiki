@@ -1,14 +1,16 @@
 [GUI]
+
 v1.4.0-beta-2
-Reverted the change - Sub Config Editor now shows only pairs that you have selected;
-Fixed spelling of word 'AUTHENTICATION';
-Trading Limits are now saved and shown correctly;
-APP when starts is now in correct size;
-Added warning messages to 'APP SETTINGS' and 'SUB CONFIG EDITOR';
-Candle stick sizes are now shown according to the exchange;
-Rollercoaster Delay setting is now shown only when Buy Strategy is selected as Rollercoaster;
-Bag Buster is now being saved to main config correctly;
-Currencies now do not loose filters if they were refreshed;
+
+* Reverted the change - Sub Config Editor now shows only pairs that you have selected;
+* Fixed spelling of word 'AUTHENTICATION';
+* Trading Limits are now saved and shown correctly;
+* APP when starts is now in correct size;
+* Added warning messages to 'APP SETTINGS' and 'SUB CONFIG EDITOR';
+* Candle stick sizes are now shown according to the exchange;
+* Rollercoaster Delay setting is now shown only when Buy Strategy is selected as Rollercoaster;
+* Bag Buster is now being saved to main config correctly;
+* Currencies now do not loose filters if they were refreshed;
 
 [GUI]
 v1.4.0-beta
