@@ -1,4 +1,4 @@
-This is the only complete list of all authorized EonBot resellers. You can apply to become a reseller by contacting @Developer in our Discord. This list is regularly updated.
+This is the only complete list of all authorized EonBot resellers. You can apply to become a reseller by contacting @Developer in our Discord. This list is updated regularly.
 
 |Discord Username |  Website |  
 |---|---|
