@@ -20,6 +20,8 @@ Now we see the bot's gui open up. Exciting! Lets start configuring the bot. We w
 
 Now let's perform basic bot configuration.
 
+**NOTE: The settings you see in the screenshots below are my personal settings including strategies. These are not "official settings". Eonbot is a versatile tool that can be configured in any variety of ways that you choose.**
+
 **SECTION: APP SETTINGS**
 
 APP SETTINGS - FILES LOCATION Click on Path to Configs (under Files Location) and point it towards the configs folder. It is critical that we are pointing towards the correct folder.
