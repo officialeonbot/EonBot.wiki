@@ -1,6 +1,9 @@
 Follow the instructions below and you will be able to install EonBot on a Windows operating system. These instructions were prepared using Windows 10. I have also tested the bot on Windows Server 2012 and 2016 with success. Now let's get started!
 
-Download the Eonbot GUI and executable files from the links below. 
+
+**Step 1: Download EonBot **
+
+Download the Eonbot GUI and executable files from the links below.
 
 Bot executable: https://www.dropbox.com/sh/3oa4l6gkdmg20jq/AACg6BGmCzMzOiNKPkSfGCwQa?dl=0
 
@@ -12,15 +15,17 @@ Let's unzip the gui folder (EonbotDesktop-v1.4.0-beta-2-win32-x64) and drag the 
 
 ![](https://image.ibb.co/fv0Ssc/Untitled_2.jpg)
 
-Now lets return to the main gui folder and open the GUI (EonbotDesktop-v1.4.0-beta-2).
+** Step 2: Open the GUI **
+
+Now lets return to the main GUI folder and open the GUI application (EonbotDesktop-v1.4.0-beta-2).
 
 Now we see the bot's gui open up. Exciting! Lets start configuring the bot. We will discuss required settings area by area. Also, please SAVE YOUR FILES by pressing the Save Settings button in the upper right hand corner of the gui any time you make a change or addition. For the remainder of this tutorial I will not provide this reminder to cut down on length. 
 
-**When making changes to config files via the gui do not navigate to the next page without saving on your current page. This is critical and helps ensure that files are not duplicated and/or formatted accordingly.**
+**When making changes to config files via the GUI do not navigate to the next page without saving on your current page. This is critical and helps ensure that files are not duplicated and/or formatted accordingly.**
 
-Now let's perform basic bot configuration.
+** Step 3: Bot Configuration **
 
-**NOTE: The settings you see in the screenshots below are my personal settings including strategies. These are not "official settings". Eonbot is a versatile tool that can be configured in any variety of ways that you choose.**
+NOTE: The settings you see in the screenshots below are my personal settings including strategies. These are not "official settings". Eonbot is a versatile tool that can be configured in any variety of ways that you choose.
 
 **SECTION: APP SETTINGS**
 
@@ -97,7 +102,7 @@ Power Shell: ./eonbot-v1.4.0-beta-3-windows-amd64.exe
 
 ![](https://image.ibb.co/mWxhAx/cmd_window_example.jpg)
 
-**Then press enter and PROFIT!**
+** Step 4: Profit! **
 
 Take a quick moment, at the very least, to review the data you see in the command window and confirm there are no issues. 
 
