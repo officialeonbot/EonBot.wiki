@@ -1,9 +1,15 @@
 ### How do I purchase a license for EonBot?
-To purchase a license for EonBot contact any of the core team members in Discord and provide them with your email address and Discord name. https://discord.gg/emUevBu
+
+To purchase a license for EonBot contact any of the core team members in Discord at https://discord.gg/emUevBu
+
 * @EonJames #2622
 * @DevDavid #5817
 * @jukeBoxHero #6492
 
+**Please provide the following information in your message when purchasing:**
+* Name of person who referred you (if any)
+* Currency you will be paying in (BTC, ETH or LTC)
+ 
  <br />
 
 ### What is included with the purchase of EonBot?
