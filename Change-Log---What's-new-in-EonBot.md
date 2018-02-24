@@ -1,4 +1,4 @@
-[GUI] v1.4.0-beta-2
+**[GUI] v1.4.0-beta-2**
 * Reverted the change - Sub Config Editor now shows only pairs that you have selected;
 * Fixed spelling of word 'AUTHENTICATION';
 * Trading Limits are now saved and shown correctly;
@@ -9,64 +9,59 @@
 * Bag Buster is now being saved to main config correctly;
 * Currencies now do not loose filters if they were refreshed;
 
-[GUI]
-v1.4.0-beta
-Automatic currencies retrieval;
-Added logo to the top left of the screen;
-Added settings 'Refresh Info Delay','Select Exchange','API KEY' and 'SECRET' to gather information from exchange and extract trading history.
-Added settings for Custom candles periods, EMA/SMA sizes;
-Added settings for enabling/disabling buying or selling;
-Added settings for minimum profit and rollercoaster delay after order;
-Logo is displayed as an icon;
-Bittrex and Poloniex Trading History(Binance coming this week);
-Merged 'Path to' settings to one;
-Main config editor and sub config editor is now split in different parts;
-Market currencies tab was moved to Main Config editor tab;
-Currencies now can be filtered by name,ticker,change,price and volume;
-Sub configs editor now contains all currencies, they don't have to be selected in main-config;
-GUI is now resizable in right,left and bottom;
-Bag buster is now disabled by default;
-Fixed error causing sub configs being 'malformed';
-Removed auto saving from APP Settings and Market Currencies;
-GUI Remote Control Password are now being covered by '*';
-Subconfigs folder is being created in selected paths to configs;
-Configs are now being saved in a readable format;
-Changed color pallate;(edited)
+**[GUI] v1.4.0-beta**
+* Automatic currencies retrieval;
+* Added logo to the top left of the screen;
+* Added settings 'Refresh Info Delay','Select Exchange','API KEY' and 'SECRET' to gather information from exchange and extract trading history.
+* Added settings for Custom candles periods, EMA/SMA sizes;
+* Added settings for enabling/disabling buying or selling;
+* Added settings for minimum profit and rollercoaster delay after order;
+* Logo is displayed as an icon;
+* Bittrex and Poloniex Trading History(Binance coming this week);
+* Merged 'Path to' settings to one;
+* Main config editor and sub config editor is now split in different parts;
+* Market currencies tab was moved to Main Config editor tab;
+* Currencies now can be filtered by name,ticker,change,price and volume;
+* Sub configs editor now contains all currencies, they don't have to be selected in main-config;
+* GUI is now resizable in right,left and bottom;
+* Bag buster is now disabled by default;
+* Fixed error causing sub configs being 'malformed';
+* Removed auto saving from APP Settings and Market Currencies;
+* GUI Remote Control Password are now being covered by '*';
+* Subconfigs folder is being created in selected paths to configs;
+* Configs are now being saved in a readable format;
+* Changed color pallate;(edited)
 
-[Bot]
-v1.4.0-beta-1
-Minimal profit setting;
-Setting to delay RollerCoaster order placing by x seconds;
-Errors, orders and general cycle info will be logged in separate files;
-Additional order confirmation layer, after which notifications are sent with more detailed info;
-Orders are identified by their strategies;
-Setting to completely enable or disable selling/buying;
-Better external trades handling;
-Custom candles periods, EMA/SMA sizes;
-Additional layers to confirm if data returned by the exchange is correct;
-Empty spaces removal from credentials data;
-Fixed/improved all exchanges backend logic;
-Configs saving to a properly formatted json file;
-More detailed error messages;
-Request rates limiting;
-Automatic currencies retrieval;(edited)
+**[Bot] v1.4.0-beta-1**
+* Minimal profit setting;
+* Setting to delay RollerCoaster order placing by x seconds;
+* Errors, orders and general cycle info will be logged in separate files;
+* Additional order confirmation layer, after which notifications are sent with more detailed info;
+* Orders are identified by their strategies;
+* Setting to completely enable or disable selling/buying;
+* Better external trades handling;
+* Custom candles periods, EMA/SMA sizes;
+* Additional layers to confirm if data returned by the exchange is correct;
+* Empty spaces removal from credentials data;
+* Fixed/improved all exchanges backend logic;
+* Configs saving to a properly formatted json file;
+* More detailed error messages;
+* Request rates limiting;
+* Automatic currencies retrieval;(edited)
 
-[BOT]
-v.1.3.4
-Fixed bot buy price re-generation on sell cycle bug, which, when coin value dropped below min tradable amount and then got quickly above it, made bot use new buy price with the old sell price (sometimes causing sell on loss);
-If sell price is lower than buy price, in logs buy price is going to be used as a minimum 'sell price';
-Min tradable amount is included in pair logs;
+**[BOT] v.1.3.4**
+* Fixed bot buy price re-generation on sell cycle bug, which, when coin value dropped below min tradable amount and then got quickly above it, made bot use new buy price with the old sell price (sometimes causing sell on loss);
+* If sell price is lower than buy price, in logs buy price is going to be used as a minimum 'sell price';
+* Min tradable amount is included in pair logs;
 
-[BOT]
-v1.3.3
-Fixed concurrent data store problem that caused bot crashes;
-Improved RollerCoaster data logging;
-Currencies list improvements;
+**[BOT] v1.3.3**
+* Fixed concurrent data store problem that caused bot crashes;
+* Improved RollerCoaster data logging;
+* Currencies list improvements;
 
-[BOT]
-v1.3.2
-Fixed sub-configs strings formatting functionality;
-Minor logging fixes;
+**[BOT] v1.3.2**
+* Fixed sub-configs strings formatting functionality;
+* Minor logging fixes;
 
 [BOT]
 v1.3.1
