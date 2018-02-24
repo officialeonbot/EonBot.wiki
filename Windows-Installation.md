@@ -36,17 +36,15 @@ NOTE: As of the writing of this wiki (02/18/18) Binance's api does not send trad
 
 **SECTION: MAIN CONFIG EDITOR**
 
-![](https://image.ibb.co/mzxbLx/MAIN_CONFIG_1.jpg)
-
 MAIN CONFIG - EONBOT AUTHENTICATION: Enter your Eonbot username and password as provided by the developers when you purchased your license. Select your exchange.
 
 MAIN CONFIG - EXCHANGE AUTHENTICATION: Enter your API's and Secret keys for your exchange account. Please remember that these API's must have permission to trade. Under API KEYS COUNT select the number of API's you choose. There is no limit. If you are trading over 10 currency pairs it is recommended to have 6 or more API's.
 
+![](https://image.ibb.co/mzxbLx/MAIN_CONFIG_1.jpg)
+
 MAIN CONFIG - STRATEGIES: This is a large and important topic that demands its own section. We will cover this more in-depth in the wiki.
 
 ![](https://image.ibb.co/hbvffx/main_config_2.jpg)
-
-![](https://image.ibb.co/kWPHSc/main_config_3.jpg)
 
 MAIN CONFIG - DCA (Dollar Cost Averaging aka Bag Buster): Another important topic with it's own wiki page.
 https://github.com/officialeonbot/EonBot/wiki/DCA---Bag-Buster
