@@ -134,7 +134,7 @@ _**./eonbot-v1.4.0-beta-1-linux-amd64**_
 
 Let's spend at least a short time and watch the info we see within Terminal. The bot is now running and able to make trades. Let's ensure that we see no errors and that all strategies look correct.
 
-# **Next Step: Profit**
+# **Final Step: Profit**
 
 Congratulations and I hope to see you in Lambo Land! Please reach out to us on Discord if you have any questions.
 
