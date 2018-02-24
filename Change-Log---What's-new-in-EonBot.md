@@ -1,7 +1,4 @@
-[GUI]
-
-v1.4.0-beta-2
-
+[GUI] v1.4.0-beta-2
 * Reverted the change - Sub Config Editor now shows only pairs that you have selected;
 * Fixed spelling of word 'AUTHENTICATION';
 * Trading Limits are now saved and shown correctly;
