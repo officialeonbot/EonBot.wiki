@@ -79,5 +79,5 @@ This will also have it's own section in the wiki. I highly recommend the use of 
 
 ![](https://image.ibb.co/doGTHc/main_config_7.jpg)
 
-Now you are ready to start the bot!
+# Now you are ready to start the bot!
 
