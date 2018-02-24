@@ -68,3 +68,16 @@ MAIN CONFIG - CURRENCY PAIRS - BTC TRADING LIMIT: Sets the amount of your exchan
 SUB CONFIGS - STRATEGIES: The use of subconfigs overrides the main configuration for a pair. 
 
 ![](https://image.ibb.co/b6dYHc/main_config_6.jpg)
+
+SUB CONFIGS - DCA: The DCA settings for an individual pair. See the DCA explanation above.
+
+![](https://image.ibb.co/kn9LVx/subconfig_other_setting.jpg)
+
+**REMOTE CONTROL (RC SETTINGS)**
+
+This will also have it's own section in the wiki. I highly recommend the use of Telegram so that you are able to monitor and make changes when you are mobile.
+
+![](https://image.ibb.co/doGTHc/main_config_7.jpg)
+
+Now you are ready to start the bot!
+
