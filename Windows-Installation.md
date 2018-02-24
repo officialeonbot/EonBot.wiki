@@ -22,8 +22,6 @@ Now let's perform basic bot configuration.
 
 **SECTION: APP SETTINGS**
 
-![](https://image.ibb.co/jCJQfx/GUI_APP_SETTINGS.jpg)
-
 APP SETTINGS - FILES LOCATION Click on Path to Configs (under Files Location) and point it towards the configs folder. It is critical that we are pointing towards the correct folder.
 
 APP SETTINGS - OTHER SETTINGS This will populate info for the GUI's trading history and the API you enter here is for that purpose ONLY. This is not the api that will be used for trading and thus when creating this API on your exchange it just needs read only access.
@@ -33,6 +31,8 @@ APP SETTINGS - SELECT EXCHANGE: Select your exchange and add the associated API 
 APP SETTINGS - REFRESH INFO DELAY: Select the interval that you want your GUI to refresh at. The lower the rate the more calls your API will make to your exchange. Please keep this in mind as some exchanges have limits on this. I have mine set to 300 (5 minutes).
 
 NOTE: As of the writing of this wiki (02/18/18) Binance's api does not send trading history and thus this feature does not work with Binance. We expect a solution soon.
+
+![](https://image.ibb.co/jCJQfx/GUI_APP_SETTINGS.jpg)
 
 **SECTION: MAIN CONFIG EDITOR**
 
