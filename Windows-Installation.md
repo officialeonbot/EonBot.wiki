@@ -1,7 +1,7 @@
 Follow the instructions below and you will be able to install EonBot on a Windows operating system. These instructions were prepared using Windows 10. I have also tested the bot on Windows Server 2012 and 2016 with success. Now let's get started!
 
 
-**Step 1: Download EonBot**
+# **Step 1: Download EonBot**
 
 Download the Eonbot GUI and executable files from the links below.
 
@@ -15,7 +15,7 @@ Let's unzip the gui folder (EonbotDesktop-v1.4.0-beta-2-win32-x64) and drag the 
 
 ![](https://image.ibb.co/fv0Ssc/Untitled_2.jpg)
 
-** Step 2: Open the GUI **
+# **Step 2: Open theGUI **
 
 Now lets return to the main GUI folder and open the GUI application (EonbotDesktop-v1.4.0-beta-2).
 
@@ -23,9 +23,9 @@ Now we see the bot's gui open up. Exciting! Lets start configuring the bot. We w
 
 **When making changes to config files via the GUI do not navigate to the next page without saving on your current page. This is critical and helps ensure that files are not duplicated and/or formatted accordingly.**
 
-** Step 3: Bot Configuration **
+**Step 3: Bot Configuration**
 
-NOTE: The settings you see in the screenshots below are my personal settings including strategies. These are not "official settings". Eonbot is a versatile tool that can be configured in any variety of ways that you choose.
+**NOTE: The settings you see in the screenshots below are my personal settings including strategies. These are not "official settings". Eonbot is a versatile tool that can be configured in any variety of ways that you choose.**
 
 **SECTION: APP SETTINGS**
 
@@ -102,7 +102,7 @@ Power Shell: ./eonbot-v1.4.0-beta-3-windows-amd64.exe
 
 ![](https://image.ibb.co/mWxhAx/cmd_window_example.jpg)
 
-** Step 4: Profit! **
+# **Step 4: Profit!**
 
 Take a quick moment, at the very least, to review the data you see in the command window and confirm there are no issues. 
 
