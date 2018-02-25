@@ -16,10 +16,13 @@ Ping Pong is best used for:
 * Generally more successful on higher time frames so that clear support and resistance levels can be identified. A one hour time frame is common among traders who use this strategy. 
 * I would recommend that you trade with higher amounts than usual on each trade so that you maximize profitability.
 
-Let's analyze the chat below. I will walk through this example as if I was analyzing the chart for the first time.
+Let's analyze the chat below. I will walk you through the process.
+* I look at the coin on a 1 hour time frame.
+* I see clear lines of support/resistance and I draw them on the chart. This is not necessary but it helps to visualize the areas. Also, 
 
 
 
-![](https://www.tradingview.com/x/gzXurq20/)
+
+![](https://www.tradingview.com/x/oVLJuchv/)
 
 
