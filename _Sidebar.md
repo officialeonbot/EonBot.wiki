@@ -38,4 +38,4 @@
 * [Community Resources](https://github.com/defvader/EonBot/wiki/Community-Resources)
 
 ## **Helpful Items**
-* [Linux - Creating a non-root user](oooo)
+* [Linux - Creating a non-root user](https://github.com/officialeonbot/EonBot/wiki/Creating-a-non-root-user-in-Linux)
