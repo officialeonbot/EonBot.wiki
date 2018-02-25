@@ -25,7 +25,7 @@ Ping Pong is best used for:
 * We want to maximize profitability and also not miss potential trades. A common practice would be to bring in the percentages by 2%-3% on each level.
 * In this situation I would set my buy at .00000056 and my sell at .00000064.
 * This would only have executed two trades over a 17 day period but each trade would have netted roughly 13% per sale after exchange fees.
-* Many of use using other strategies on the bot average around 1%-2% per day. This ONE strategy could reach the same amount, or better, in only one trade per week provided the trader invested a serious amount of capital per trade. You can see the power of this strategy if used correctly.
+* Many of us using other strategies on the bot average around 1%-2% per day. This ONE strategy could reach the same amount, or better, in only one trade per week provided the trader invested a serious amount of capital per trade. You can see the power of this strategy if used correctly.
 
 **Alternate option and one which I prefer:**
 * Follow the same process above and define support levels. 
