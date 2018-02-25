@@ -249,5 +249,71 @@ MAIN CONFIG
 }
 ```
 
-SUBCONFIG: https://api.myjson.com/bins/16o0tl
+SUBCONFIG
+
+```
+{
+  "sub_settings": {
+    "pingpong_buy_price": 123,
+    "pingpong_sell_price": 123,
+    "trading_limit": 0.0012
+  },
+  "sub_overridable_settings": {
+    "enable_buying": true,
+    "enable_selling": true,
+    "min_profit_percentage": 0.85,
+    "candle_period": "15m",
+    "ema_size": 20,
+    "sma_size": 20,
+    "rollercoaster_delay_after_order": 0,
+    "enable_bag_buster": true,
+    "bag_buster_buy_levels": [
+      {
+        "amount_percent": 100,
+        "price_drop_percent": 2.5
+      },
+      {
+        "amount_percent": 100,
+        "price_drop_percent": 3.5
+      },
+      {
+        "amount_percent": 100,
+        "price_drop_percent": 4.5
+      },
+      {
+        "amount_percent": 100,
+        "price_drop_percent": 6.0
+      },
+      {
+        "amount_percent": 100,
+        "price_drop_percent": 7.5
+      }  
+    ],
+    "bag_buster_levels_loop": false,
+    "bag_buster_loop_only_last_level": false,
+    "buy_strategy": "SPARK",
+    "sell_strategy": "BASIC",
+    "basic_percentage_to_buy": 25,
+    "basic_percentage_to_sell": 0.75,
+    "low_bb": 25,
+    "high_bb": 25,
+    "spark_percentage_to_buy": 2.5,
+    "spark_percentage_to_sell": 0.85,
+    "spark_buy_base_indicator": "EMA",
+    "spark_sell_base_indicator": "EMA",
+    "spark_dynamic_buy_price": false,
+    "spark_dynamic_sell_price": false,
+    "rollercoaster_percentage_to_buy": 10,
+    "rollercoaster_percentage_to_sell": 10,
+    "use_trends_on_buy": true,
+    "use_trends_on_sell": true,
+    "use_latest_price_when_buy_price_not_found": false,
+    "cancel_open_orders": true,
+    "open_orders_cancel_delay": 30,
+    "sell_coins_on_start": false,
+    "sell_coins_on_loss": false,
+    "loss_percentage_to_activate_sell": 40
+  }
+}
+```
 
