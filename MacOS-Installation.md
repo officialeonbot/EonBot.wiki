@@ -1,4 +1,4 @@
-Hello! MacOS installation is essentially the same as Linux. You will me operating out of Terminal. However, as of the date  of this Wiki (02/18/18) there is not a GUI available for MacOS. Here is the overview of the installation on a Mac:
+Hello! MacOS installation is essentially the same as Linux. You will be operating out of Terminal. However, as of the date  of this Wiki (02/18/18) there is not a GUI available for MacOS. Here is the overview of the installation on a Mac:
 
 # **Step 1** - Follow the basic installation steps in the Linux tutorial: 
 
