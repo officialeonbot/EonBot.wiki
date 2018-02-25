@@ -1,6 +1,6 @@
 Here are examples of properly set config files for reference.
 
-MAIN CONFIG
+# MAIN CONFIG
 
 ```
 {
@@ -249,7 +249,7 @@ MAIN CONFIG
 }
 ```
 
-SUBCONFIG
+# SUBCONFIG
 
 ```
 {
