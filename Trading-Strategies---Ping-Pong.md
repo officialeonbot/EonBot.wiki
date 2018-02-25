@@ -31,6 +31,7 @@ Ping Pong is best used for:
 * I would use Basic + trends as this is a simple and straightforward strategy that can deliver consistent gains and yet also has the ability to ride an uptrending coin.
 * If I suspect a pump is coming I may decide to use Rollercoaster as it will ride the price to a peak and then sell after a reversal is confirmed. 
 
+NOTE: Right click on the image below and choose to show the pic in a new tab to see a large, more easily readable version.
 ![](https://www.tradingview.com/x/4H9xN9U6/)
 
 
