@@ -26,7 +26,7 @@ Ping Pong is best used for:
 
 **Alternate option and one which I prefer:**
 * Follow the same process above and define support levels. 
-* Set Ping Pong to buyol . Rat support level.
+* Set Ping Pong to buy at support level.
 * Use an alternate strategy to sell based on the price action you project on that coin. Basic and Rollercoaster would be my preferences.
 * I would use Basic + trends as this is a simple and straightforward strategy that can deliver consistent gains and yet also has the ability to ride an uptrending coin.
 * If I suspect a pump is coming I may decide to use Rollercoaster as it will ride the price to a peak and then sell after a reversal is confirmed. 
