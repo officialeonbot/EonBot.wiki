@@ -33,6 +33,7 @@ Ping Pong is best used for:
 * Use an alternate strategy to sell based on the price action you project on that coin. Basic and Rollercoaster would be my preferences.
 * I would use Basic + trends as this is a simple and straightforward strategy that can deliver consistent gains and yet also has the ability to ride an uptrending coin.
 * If I suspect a pump is coming I may decide to use Rollercoaster as it will ride the price to a peak and then sell after a reversal is confirmed. 
+* The advantage of this method is that you have a dynamic sell method as opposed to a static one. If you use Ping Pong to sell, and the price action turns against you, a potential sale could be missed and a positive trade could turn into a negative one. On the other hand your coin could breakout and pump and then you could sell at a level below where you would have liked to. Using Basic or Rollercoaster to sell is a safer and likely more profitable method over time.
 
 NOTE: Right click on the image below and choose to show the pic in a new tab to see a large, more easily readable version.
 ![](https://www.tradingview.com/x/4H9xN9U6/)
