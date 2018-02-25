@@ -15,7 +15,7 @@ Now open a Terminal connection by clicking the command window/terminal icon. Thi
 
 ![](https://objects-us-west-1.dream.io/kbimages/images/24_WinSCP.png)
 
-**NOTE: It is not necessary but recommended that you create a non-root user in Linux. Here is a tutorial on how to do this: **https://github.com/officialeonbot/EonBot/wiki/Creating-a-non-root-user-in-Linux
+**NOTE: It is not necessary but recommended that you create a non-root user in Linux. Here is a tutorial on how to do this:** https://github.com/officialeonbot/EonBot/wiki/Creating-a-non-root-user-in-Linux
 
 # **Step 2: Update your VPS**
 
