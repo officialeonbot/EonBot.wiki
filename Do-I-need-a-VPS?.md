@@ -9,14 +9,9 @@ The majority of traders start out by accessing Eonbot through their home compute
 Conducting trades on the same network and operating system that you use for personal business is less than optimal. Even when local networks are password protected, they remain highly vulnerable to outside attacks. A VPS adds another major layer of security, making it far more difficult for hackers to gain access or for viruses to get through. Imagine what a disaster it would be if someone gained access to your trading information. With a VPS, you can say goodbye to those worries.
 
 
-**Impressive Scalability**
-
-When you initially start trading Forex, it’s easy to feel like you have everything that you need for the foreseeable future. However, as your trades become more sophisticated and involved, your technology needs are sure to evolve and change. With a VPS, you can easily grow and expand without having to start over again from scratch.
-
-
 **Exceptional Latency**
 
-One of the best things about using a VPS is that most VPS providers let you choose from dozens of locations around the world. This is advantageous for Forex trading because you can deliberately choose VPS hosting that is within close proximity of your desired broker. In turn, latency is drastically improved, so trades are conducted more quickly and effectively. In the fast-paced world of Forex trading, every little bit helps.
+One of the best things about using a VPS is that most VPS providers let you choose from dozens of locations around the world. This is advantageous for crypto trading because you can deliberately choose VPS hosting that is within close proximity of your exchange. In turn, latency is drastically improved, so trades are conducted more quickly and effectively. In the fast-paced world of Forex trading, every little bit helps.
 
 
 **Superior Accessibility**
