@@ -34,15 +34,24 @@ By now, you’re probably thinking that using VPS will be too expensive. However
 
 Many of these VPS providers offer a variety of operating systems, payment options and server locations. Check with them directly for details.
 
+
 https://contabo.com/?show=vps
+
 Monthly price: 6.99 EUR for basic package.
 
+
 https://virmach.com/windows-remote-desktop-vps/
+
 Monthly price: $7.00 USD
 
+
 https://virmach.com/best-cheapest-linux-vps/
+
 Monthly price: $4.00 USD per month.
 
+
 https://www.digitalocean.com/pricing/
+
 Monthly price: $5.00 USD
+
 **NOTE:** DO offers headless Linux options only. Do not use if you are not familiar with Linux and are comfortable operating in Terminal.
