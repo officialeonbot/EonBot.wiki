@@ -54,4 +54,4 @@ https://www.digitalocean.com/pricing/
 
 * Monthly price: $5.00 USD
 
-**NOTE:** DO offers headless Linux options only. Do not use if you are not familiar with Linux and are comfortable operating in Terminal.
+**NOTE:** DO offers headless Linux options only. Do not use if you are not familiar with Linux and are not comfortable operating in Terminal.
