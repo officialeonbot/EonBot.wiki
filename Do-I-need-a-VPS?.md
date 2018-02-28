@@ -55,3 +55,12 @@ https://www.digitalocean.com/pricing/
 * Monthly price: $5.00 USD
 
 **NOTE:** DO offers headless Linux options only. Do not use if you are not familiar with Linux and are not comfortable operating in Terminal.
+
+# Professional Installation Services
+
+We offer a professional installation service for Eonbot. This service includes:
+
+* Full installation of the bot on your vps via Team Viewer
+* Assistance with initial strategy settings and currency selection
+
+For this service please contact @defvader#2849 on Discord for cost and availability.
