@@ -32,7 +32,6 @@
 * [DCA - Bag Buster](https://github.com/defvader/EonBot/wiki/DCA---Bag-Buster)
 
 ## **Troubleshooting**
-* [Known Issues](https://github.com/defvader/EonBot/wiki/Known-Issues)
 * [Common Errors](https://github.com/defvader/EonBot/wiki/Common-Errors)
 
 ## **Resources**
