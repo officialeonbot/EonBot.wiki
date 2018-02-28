@@ -10,7 +10,7 @@
 
 ## **Installation**
 * [Supported Exchanges](https://github.com/defvader/EonBot/wiki/Supported-Exchanges)
-* [Do I need a VPS?] (https://github.com/officialeonbot/EonBot/wiki/Do-I-need-a-VPS%3F)
+* [Do I need a VPS?](https://github.com/officialeonbot/EonBot/wiki/Do-I-need-a-VPS%3F)
 * [Windows](https://github.com/defvader/EonBot/wiki/Windows-Installation)
 * [Linux Desktop](https://github.com/officialeonbot/EonBot/wiki/Linux-Installation)
 * [Linux Headless](https://github.com/defvader/EonBot/wiki/Linux-Headless-Installation)
