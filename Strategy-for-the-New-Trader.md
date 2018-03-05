@@ -26,7 +26,7 @@ Period: 3 mins (recommended 15 mins for new traders)
 # Real Life Example
 See the comments on the chart below. The bot buys VEN/BTC at 0.00039384 and then sells at 0.00041087 for a 4.3% gain.  Yes, a *4.3% gain* when the sell % was only set to 0.85%. This is the power of the trend watcher in action. It rode the price up and then sold on a reversal.
 
-![](https://www.tradingview.com/x/DTDs5SAv/)
+![](https://www.tradingview.com/x/Qgjas9tZ/)
 
 Note: Ignore the NEO buy inbetween. ;)
 
