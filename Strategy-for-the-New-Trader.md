@@ -49,6 +49,10 @@ Note: Ignore the NEO buy inbetween. ;)
 
 # FAQ
 
+Q: Why 15 minute periods?
+
+A: A few reasons. 15 min periods perform well on backtesting. This is because they are just long enough to filter out many false breakouts and short enough to get in on positive price movement before the move is exhausted.
+
 Q: What amount per trade would you recommend?
 
 A: Whatever you're comfortable with. 10%-20$ of your total balance per trade is typical but I would use the minimum amount per trade possible until you feel comfortable.
