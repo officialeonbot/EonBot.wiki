@@ -23,7 +23,7 @@ A Changelog is available here in the wiki.
 ### How to Purchase EonBot
 To purchase a license for EonBot contact any of the core team members in Discord and provide them with your email address and Discord name.
 
-* @EonJames #2622
+* @EonJames #7777
 
 * @DevDavid #5817
 
