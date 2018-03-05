@@ -28,6 +28,9 @@ See the comments on the chart below. The bot buys VEN/BTC at 0.00039384 and then
 
 ![](https://www.tradingview.com/x/pxQZkdQo/)
 
+Note: Ignore the NEO buy inbetween. ;)
+
+![](https://image.ibb.co/nDUYyS/Screenshot_20180304_224511.jpg)
 
 
 
