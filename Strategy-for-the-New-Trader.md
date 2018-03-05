@@ -59,6 +59,6 @@ A: Hopefully you don't need to but yes this is a perfect combination of strategi
 
 Q: How would I modify this strategy to get more trades per day? Wouldn't I get more trades at 1% below EMA? 
 
-A: Sure but then you also open yourself up to more risk and you'll need the sells to go consistently above 1.5% to really profit (on average) or your profit will be eaten up by fees. Personally I'd rather have 1-3 high-probability trades at higher buy amounts than 4-7 lower-probability trades.
+A: Sure but then you also open yourself up to more risk and you'll need the sells to go consistently above 1.5% to really profit (on average) or your profit will be eaten up by fees. Personally I'd rather have 1-3 high-probability trades at higher buy amounts than 4-7 lower-probability trades. Look at the chart above as an example of this. If I had the buy set at 1% I would have likely ended up with a bag I would have had to DCA my way out of. Would I have been able to DCA into a profitable trade? Yes. But it would have taken longer to get to a profitable position. Patience is a virtue.
   
 
