@@ -24,6 +24,7 @@
 * [Remote Control Setup and Usage](https://github.com/defvader/EonBot/wiki/Remote-Control-Setup-and-Usage)
 
 ## **Trading Strategies**
+* [Strategy for New Traders](https://github.com/officialeonbot/EonBot/wiki/Strategy-for-the-New-Trader)
 * [Ping Pong](https://github.com/defvader/EonBot/wiki/Trading-Strategies---Ping-Pong)
 * [Basic](https://github.com/defvader/EonBot/wiki/Trading-Strategies---Basic)
 * [Spark](https://github.com/defvader/EonBot/wiki/Trading-Strategies---Spark)
