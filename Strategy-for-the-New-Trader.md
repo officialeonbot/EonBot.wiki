@@ -4,7 +4,7 @@ The honest answer is that any of the bot's strategies can be profitable on the r
 
 # The Settings
 
-Period: 15 mins
+Period: 3 mins (recommended 15 mins for new traders)
 
 **Buy Strategy: SPARK**
 
@@ -24,7 +24,7 @@ Period: 15 mins
 
 
 # Real Life Example
-See the comments on the chart below. The bot buys VEN/BTC at 0.00039384 and then sells almost 6.5 hours later at 0.00041087 for a 4.3% gain.  Yes, a *4.3% gain* when the sell % was only set to 0.85%. This is the power of the trend watcher in action. It rode the price up and then sold on a reversal.
+See the comments on the chart below. The bot buys VEN/BTC at 0.00039384 and then sells at 0.00041087 for a 4.3% gain.  Yes, a *4.3% gain* when the sell % was only set to 0.85%. This is the power of the trend watcher in action. It rode the price up and then sold on a reversal.
 
 ![](https://www.tradingview.com/x/DTDs5SAv/)
 
@@ -49,9 +49,9 @@ Note: Ignore the NEO buy inbetween. ;)
 
 # FAQ
 
-Q: Why 15 minute periods?
+Q: Why 15 minute periods for new traders?
 
-A: A few reasons. 15 min periods perform well on backtesting. This is because they are just long enough to filter out many false breakouts and short enough to get in on positive price movement before the move is exhausted.
+A: A few reasons. 15 min periods perform well on backtesting. This is because they are just long enough to filter out many false breakouts and short enough to get in on positive price movement before the move is exhausted. This strategy can work on ANY timeframe but you will want to chart it before you feel comfortable. In the meantime, in order to be safe, I would recommend 15 min periods.
 
 Q: What amount per trade would you recommend?
 
