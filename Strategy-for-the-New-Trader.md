@@ -40,3 +40,22 @@ See the comments on the chart below. The bot buys VEN/BTC at 0.00039384 and then
 * Takes advantage of one of the best features the bot has to offer, the trend watcher, on both buys and sells. 
 
 * Easy to stop/start when needed.
+
+* Works on trading for any pair type - BTC, USDT, ETH, etc.
+
+
+# FAQ
+
+Q: What amount per trade would you recommend?
+
+A: Whatever you're comfortable with. 10%-20$ of your total balance per trade is typical but I would use the minimum amount per trade possible until you feel comfortable.
+
+Q: Can you combine DCA with this strategy?
+
+A: Hopefully you don't need to but yes this is a perfect combination of strategies. You are already buying below the EMA and so it is unlikely you would need to move through more than 2-3 DCA levels before a profitable sale is made. Check out the DCA/Bag Buster section of the wiki for recommended settings.
+
+Q: How would I modify this strategy to get more trades per day? Wouldn't I get more trades at 1% below EMA? 
+
+A: Sure but then you also open yourself up to more risk and you'll need the sells to go consistently above 1.5% to really profit (on average) or your profit will be eaten up by fees. Personally I'd rather have 1-3 high-probability trades at higher buy amounts than 4-7 lower-probability trades.
+  
+
