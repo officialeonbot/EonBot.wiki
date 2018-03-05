@@ -1,6 +1,6 @@
 Hello everyone! One of the most frequent questions we're asked is: what is a profitable strategy that I can use?
 
-The honest answer is that any of the bot's strategies can be profitable on the right coin. But when using a bot, and trying to understand how this all fits together, we understand that you need a place to start. Here are the settings that our Community Manager, DefVader, runs on his bot. We'll start with the settings themselves ad then give you an example of their usage and finally, the logic behind WHY these settings are used.
+The honest answer is that any of the bot's strategies can be profitable on the right coin. But when using a bot, and trying to understand how this all fits together, we understand that you need a place to start. Here are the settings that our Community Manager, DefVader, runs on his bot. We'll start with the settings themselves and then give you an example of their usage and finally, the logic behind WHY these settings are used.
 
 # The Settings
 
