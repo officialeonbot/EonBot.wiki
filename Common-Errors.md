@@ -1,4 +1,4 @@
-**ISSUE: DCA/Bag Buster is not properly calculating the average buy price when using Basic as a sell strategy. **
+**ISSUE: DCA/Bag Buster is not properly calculating the average buy price when using Basic as a sell strategy.**
 
 RESOLUTION: Do not use DCA/Bag Buster with Basic for selling. 
 
