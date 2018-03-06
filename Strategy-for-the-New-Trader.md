@@ -49,7 +49,7 @@ Note: Ignore the NEO buy inbetween. ;)
 
 # FAQ
 
-Q: How exactly to you chart this strategy?
+Q: How exactly do you chart this strategy?
 A: 
 
 
