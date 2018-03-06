@@ -49,6 +49,10 @@ Note: Ignore the NEO buy inbetween. ;)
 
 # FAQ
 
+Q: How exactly to you chart this strategy?
+A: 
+
+
 Q: Why 15 minute periods for new traders?
 
 A: A few reasons. 15 min periods perform well on backtesting. This is because they are just long enough to filter out many false breakouts and short enough to get in on positive price movement before the move is exhausted. This strategy can work on ANY timeframe but you will want to chart it before you feel comfortable. In the meantime, in order to be safe, I would recommend 15 min periods.
