@@ -5,7 +5,7 @@ Now let's walk through the steps!
 # Main Configuration Remote Setup
 ![](https://image.ibb.co/mUMDVH/GUI_RC_1.jpg)
 1. Select **Configuration**.
-2. Select **RC Settings**.
+2. Select **RC Settings** in the upper right hand corner of the GUI.
 3. Enable the **GUI Remote Control**.
 4. **Create a Username and Password** for your remote control. NOTE: This can be any combination of username and password that you choose and is not connected in any way to the Eonbot username/password in the Authentication settings. 
 5. Under **GUI Remote Control Port** select the port on your remote computer/vps that your remote control will connect to. The port must be above 1024. If you are unfamiliar with ports you can read the following links below but there is no reason to overthink this. Select an unused port number above 1024 and you'll be set.
