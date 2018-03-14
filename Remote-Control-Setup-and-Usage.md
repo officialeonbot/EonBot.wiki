@@ -28,6 +28,12 @@ Now let's walk through the steps!
 4. Enter in the **port, username and password** you created for the Remote Control in the first section of this tutorial.
 5. Press the Connect button in the upper right hand corner of EonView. 
 6. We are now connected!  Check the pic below to see how this looks.
+![](https://image.ibb.co/gvjHqH/Eon_View_RC_4.jpg)
+
+# Using the Remote Control
+
+There are many great ways to use your Remote Control!  Here are the current options.
+
 
 
 
