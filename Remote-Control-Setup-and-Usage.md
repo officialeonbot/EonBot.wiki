@@ -13,6 +13,8 @@ Now let's walk through the steps!
 * https://www.howtogeek.com/howto/28609/how-can-i-tell-what-is-listening-on-a-tcpip-port-in-windows/
 6. **Save your settings** before you proceed to the next step.
 
+**Note:** To ensure proper connection of the Remote Control to the bot make sure that if you have a firewall/anti-virus running on your machines (remote, home) that you have granted permissions so that the connection is not blocked. Currently when troubleshooting Remote Control issues for our users this has been the issue 100% of the time.
+
 # File Check
 1. Upon saving your settings you will now have a file in your **Configs folder** called **remote-config.json**.
 2. This file should be in the configs folder where the bot will be located (vps, machine where bot is running, etc).
@@ -28,11 +30,18 @@ Now let's walk through the steps!
 4. Enter in the **port, username and password** you created for the Remote Control in the first section of this tutorial.
 5. Press the Connect button in the upper right hand corner of EonView. 
 6. We are now connected!  Check the pic below to see how this looks.
+
 ![](https://image.ibb.co/gvjHqH/Eon_View_RC_4.jpg)
 
 # Using the Remote Control
 
 There are many great ways to use your Remote Control!  Here are the current options.
+
+1. Stop: Press this stop your bot.
+2. Start: Press this to Start your bot.
+3. Restart: Press this to perform a restart on the bot.
+4. Download Files: You can download your config files in order to make changes.
+
 
 
 
