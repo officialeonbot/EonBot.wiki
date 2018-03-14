@@ -11,6 +11,23 @@ Now let's walk through the steps!
 5. Under **GUI Remote Control Port** select the port on your remote computer/vps that your remote control will connect to. The port must be above 1024. If you are unfamiliar with ports you can read the following links below but there is no reason to overthink this. Select an unused port number above 1024 and you'll be set.
 * https://www.tecmint.com/find-open-ports-in-linux/
 * https://www.howtogeek.com/howto/28609/how-can-i-tell-what-is-listening-on-a-tcpip-port-in-windows/
+6. **Save your settings** before you proceed to the next step.
+
+# File Check
+1. Upon saving your settings you will now have a file in your **Configs folder** called **remote-config.json**.
+2. This file should be in the configs folder where the bot will be located (vps, machine where bot is running, etc).
+3. The bot should be running before you proceed to the next step.
+
+# Remote Control Dashboard
+![](https://image.ibb.co/cnAqAH/GUI_RC_2.jpg)
+1. Open EonView on the machine you will be connecting FROM.
+2. Select **Remote Control** from the left hand menu to access the **Remote Control Dashboard**.
+3. Under Sever Address place the IP address of where your bot is running. If you are on a vps, your provider will have this address for you. If you need help locating the IP address use the links below to help you.
+* https://www.wikihow.com/Check-the-IP-Address-in-Linux
+* https://www.tp-link.com/il/faq-838.html 
+4. Enter in the **port, username and password** you created for the Remote Control in the first section of this tutorial.
+5. Press the Connect button in the upper right hand corner of EonView. 
+6. We are now connected!  Check the pic below to see how this looks.
 
 
 
