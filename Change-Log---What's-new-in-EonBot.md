@@ -1,4 +1,4 @@
-**[GUI] v1.4.0-beta-3
+**[GUI] v1.4.0-beta-3**
 * Added new settings to the main-config and sub-config
 * Added auth-config editor!
 * You're now able to download and send files through Remote Control!
@@ -6,7 +6,7 @@
 * Added Binance trading history! (It's premature version so please be cautious and be patient!)
 * Removed some settings from Remote Control config
 
-**[GUI] v1.4.0-beta-4
+**[GUI] v1.4.0-beta-4**
 * Re-added removed settings from remote-config.json and editor
 * Removed unnecessary settings from remote-config.json and editor
 * Added DCA limit (30) and API limit (20)
@@ -14,13 +14,13 @@
 * Trading Limit bug fix
 * Changed some styles
 
-**[BOT] v1.4.0-beta-3
+**[BOT] v1.4.0-beta-3**
 * BB strategy improvements
 * BB bug (that caused bot crashes) fix
 * General logging improvement
 * Better manual orders handling
 
-**[BOT] v1.4.0-beta-2
+**[BOT] v1.4.0-beta-2**
 * Fixed unexpected bot crash when printing info to log files
 * Fixed RollerCoaster order placing with min profit sell price problem
 * Fixed funds checker bug
