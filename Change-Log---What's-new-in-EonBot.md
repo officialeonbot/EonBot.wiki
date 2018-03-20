@@ -1,42 +1,42 @@
 **[GUI] v1.4.0-beta-3
-* Added new settings to the main-config and sub-config;
+* Added new settings to the main-config and sub-config
 * Added auth-config editor!
 * You're now able to download and send files through Remote Control!
-* Fixed currencies searching bug;
+* Fixed currencies searching bug
 * Added Binance trading history! (It's premature version so please be cautious and be patient!)
-* Removed some settings from Remote Control config;(edited)
+* Removed some settings from Remote Control config
 
 **[GUI] v1.4.0-beta-4
-* Re-added removed settings from remote-config.json and editor;
-* Removed unnecessary settings from remote-config.json and editor;
-* Added DCA limit (30) and API limit (20);
-* Some saving bug fixes;
-* Trading Limit bug fix;
-* Changed some styles;
+* Re-added removed settings from remote-config.json and editor
+* Removed unnecessary settings from remote-config.json and editor
+* Added DCA limit (30) and API limit (20)
+* Some saving bug fixes
+* Trading Limit bug fix
+* Changed some styles
 
 **[BOT] v1.4.0-beta-3
-* BB strategy improvements;
-* BB bug (that caused bot crashes) fix;
-* General logging improvement;
+* BB strategy improvements
+* BB bug (that caused bot crashes) fix
+* General logging improvement
 * Better manual orders handling
 
 **[BOT] v1.4.0-beta-2
-* Fixed unexpected bot crash when printing info to log files;
-* Fixed RollerCoaster order placing with min profit sell price problem;
-* Fixed funds checker bug;
-* Improved inter cycle info saving;
-* Improved logging system;
+* Fixed unexpected bot crash when printing info to log files
+* Fixed RollerCoaster order placing with min profit sell price problem
+* Fixed funds checker bug
+* Improved inter cycle info saving
+* Improved logging system
 
 **[GUI] v1.4.0-beta-2**
-* Reverted the change - Sub Config Editor now shows only pairs that you have selected;
-* Fixed spelling of word 'AUTHENTICATION';
-* Trading Limits are now saved and shown correctly;
-* APP when starts is now in correct size;
-* Added warning messages to 'APP SETTINGS' and 'SUB CONFIG EDITOR';
-* Candle stick sizes are now shown according to the exchange;
-* Rollercoaster Delay setting is now shown only when Buy Strategy is selected as Rollercoaster;
-* Bag Buster is now being saved to main config correctly;
-* Currencies now do not loose filters if they were refreshed;
+* Reverted the change - Sub Config Editor now shows only pairs that you have selected
+* Fixed spelling of word 'AUTHENTICATION'
+* Trading Limits are now saved and shown correctly
+* APP when starts is now in correct size
+* Added warning messages to 'APP SETTINGS' and 'SUB CONFIG EDITOR'
+* Candle stick sizes are now shown according to the exchange
+* Rollercoaster Delay setting is now shown only when Buy Strategy is selected as Rollercoaster
+* Bag Buster is now being saved to main config correctly
+* Currencies now do not loose filters if they were refreshed
 
 **[GUI] v1.4.0-beta**
 * Automatic currencies retrieval;
