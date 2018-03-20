@@ -14,7 +14,7 @@ We have a growing community on Discord and would be happy if you joined! https:/
 
 * v1.4 has been released and is still in beta!
 
-A Changelog is available here in the wiki.
+A Changelog is available here in the wiki - https://goo.gl/CZzQz3
 
  <br />
 
