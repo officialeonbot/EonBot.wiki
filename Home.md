@@ -12,9 +12,7 @@ We have a growing community on Discord and would be happy if you joined! https:/
 * Bot version: v1.3.4
 * GUI version: v1.3.1
 
-* Bot Beta version: v1.4
-* Bot Beta version: v1.4 Beta 2
-
+* v1.4 has been released and is still in beta!
 
 A Changelog is available here in the wiki.
 
