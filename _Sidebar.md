@@ -13,7 +13,6 @@
 * [Do I need a VPS?](https://github.com/officialeonbot/EonBot/wiki/Do-I-need-a-VPS%3F)
 * [Windows](https://github.com/defvader/EonBot/wiki/Windows-Installation)
 * [Linux Desktop](https://github.com/officialeonbot/EonBot/wiki/Linux-Installation)
-* [Linux Headless](https://github.com/defvader/EonBot/wiki/Linux-Headless-Installation)
 * [MacOS](https://github.com/defvader/EonBot/wiki/MacOS-Installation)
 * [ARM/Raspberry Pi](https://github.com/officialeonbot/EonBot/wiki/ARM-Raspberry-Pi-Installation)
 
