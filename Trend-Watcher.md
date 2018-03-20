@@ -1,6 +1,6 @@
 # Introduction
 
-One of the most exciting aspects of Eonbot is that, in Basic and Spark strategies, we have the option to compliment those strategies with a Trend Watcher! **The goal of this setting is to help you trade only once a trend has been confirmed.** The trends setting is an option on Basic and Spark strategies.
+One of the most exciting aspects of Eonbot is that, in Basic and Spark strategies, we have the option to compliment those strategies with a Trend Watcher! **The goal of this setting is to help you trade only once a trend has been confirmed.** 
 
 # Things to Understand
 
