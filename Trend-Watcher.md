@@ -58,15 +58,11 @@ As we can see in the pic below the EMA price is higher than the SMA price. This 
 
 # Downtrend
 
-Using the same coin example and setup above, we now see the price move later into a downtrend.
+Using the same coin example and setup above, we now see that the EMA has moved below the SMA and thus a downtrend has been confirmed.
 
-**SMA Price: .0000942205**
+**SMA Price: .000095072**
 
-* Blue line in the pic below.
-
-**EMA Price: .0000957608**
-
-* Orange line in the pic below.
+**EMA Price: .000094676**
 
 ![](https://image.ibb.co/kC8zxx/Downtrend.jpg)
 
