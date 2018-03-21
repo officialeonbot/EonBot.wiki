@@ -76,9 +76,9 @@ Coin: WABI
 
 Candle period: 30 minutes
 
-SMA: 20 period
+SMA: 20 period (blue line below with a band set at 1.2%, our buy price)
 
-EMA: 5 period
+EMA: 5 period (yellow line below)
 
 Buy Strategy: Spark at 1.2%
 
@@ -87,6 +87,10 @@ Sell Strategy: Basic at .90%
 Trend Watcher: ON
 
 Dynamic Price: OFF
+
+The buy: The trend watcher sees an uptrending EMA (orange line) and the current price is just below our buy percentage of 1.2% (edge of the band). Both conditions are met therefore a buy is initiated.
+
+The sell: The trend watcher sees a downrending EMA and the current price is above our sell target of .9%. Both conditions are met and the bot initiates a sell. In this instance the bot would have sold at 1.2% above the buy price. I have personally had sells where the trend watcher sold at over 5% above buy price as the bot will ride the price up until a downtrend is confirmed.
 
 ![](https://image.ibb.co/iyvjVH/Trend_Buy_Sell_example.jpg)
 
