@@ -30,6 +30,7 @@
 * [Rollercoaster](https://github.com/defvader/EonBot/wiki/Trading-Strategies---Rollercoaster)
 * [Bollinger Band](https://github.com/defvader/EonBot/wiki/Trading-Strategies---Bollinger-Band)
 * [DCA - Bag Buster](https://github.com/defvader/EonBot/wiki/DCA---Bag-Buster)
+* [Trend Watcher](https://github.com/officialeonbot/EonBot/wiki/Trend-Watcher)
 
 ## **Troubleshooting**
 * [Common Errors](https://github.com/defvader/EonBot/wiki/Common-Errors)
