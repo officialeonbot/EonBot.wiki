@@ -9,6 +9,7 @@ To purchase a license for EonBot contact any of the core team members in Discord
 **Please provide the following information in your message when purchasing:**
 * Name of person who referred you (if any)
 * Currency you will be paying in (BTC, ETH or LTC)
+* The cost of license is currently .03 BTC or equivalent in ETH or LTC.
  
  <br />
 
