@@ -74,7 +74,7 @@ Current price: .00009628
 
 * Orange line in the pic below.
 
-As we can see in the pic below the EMA price is higher than the SMA price. This is used as confirmation of an uptrend. The way to think about this is that the weighted average of the most recent price action is greater then the weighted average of the price action overall. 
+As we can see in the pic below the EMA of the current candle is higher than the EMA of the previous candle. This is used as confirmation of an uptrend. 
 
 ![](https://image.ibb.co/e80jVH/Uptrend.jpg)
 
