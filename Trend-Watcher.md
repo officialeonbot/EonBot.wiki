@@ -46,7 +46,11 @@ Current price: .00009628
 
 **SMA Price: .0000942205**
 
+* Blue line in the pic below.
+
 **EMA Price: .0000957608**
+
+* Orange line in the pic below.
 
 As we can see in the pic below the EMA price is higher than the SMA price. This is used as confirmation of an uptrend.
 
