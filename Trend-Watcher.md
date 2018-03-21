@@ -1,6 +1,8 @@
 # Introduction
 
-One of the most exciting aspects of Eonbot is that, in Basic and Spark strategies, we have the option to compliment those strategies with a Trend Watcher! **The goal of this setting is to help you trade only once a trend has been confirmed.** For confirmation of a trend the bot reviews the current price of the coin and the Exponential Moving Average (EMA) length you've set in your bot's configuration. 
+One of the most exciting aspects of Eonbot is that, in Basic and Spark strategies, we have the option to compliment those strategies with a Trend Watcher! **The goal of this setting is to help you trade only once a trend has been confirmed.** 
+
+For confirmation of a trend the bot reviews the Exponential Moving Average (EMA) length you've set in your bot's configuration. 
 
 When the EMA of the current candle is above the EMA of the previous candle an uptrend is confirmed.
 
@@ -13,8 +15,12 @@ Let's go into detail and explore what this all means, including an actual exampl
 **Before we start you will need to have a firm grasp of Basic and Spark strategies as well as the two types of moving averages that Eonbot uses.**
 
 * Basic (https://github.com/officialeonbot/EonBot/wiki/Trading-Strategies---Basic)
+
 * Spark (https://github.com/officialeonbot/EonBot/wiki/Trading-Strategies---Spark)
-* Exponential and Simple Moving Averages (EMA and SMA) (link coming soon)
+
+* Simple Moving Average: The simple moving average is calculated by adding up the closing prices of the last X number of periods and then dividing that number by that same number of periods thus creating an average.
+
+* Exponential Moving Average: An EMA is similar to an SMA except it's calculation gives more weight to recent price action which makes it react faster to recent price changes.
 
 # Uptrend
 
@@ -40,11 +46,13 @@ Current price: .00009628
 
 **SMA Price: .0000942205**
 
-* The simple moving average is calculated by adding up the closing prices of the last X periods, in this case 20 periods, and then dividing that number by 20 thus creating an average.
-
 **EMA Price: .0000957608**
 
-* An EMA is similar to an SMA except it's calculation gives more weight to recent price action.
+As we can see in the pic below the EMA price is higher than the SMA price. This is used as confirmation of an uptrend.
+
+![](https://image.ibb.co/e80jVH/Uptrend.jpg)
+
+# Downtrend
 
 
 
