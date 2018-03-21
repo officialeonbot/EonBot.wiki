@@ -1,3 +1,11 @@
+**[GUI]v1.4.0-beta-5
+* Binance Time now sorts according to the sell date
+* Added 'Use ask/bid prices instead of last price' setting
+* Fixed files loading bug when path is changed
+* In SubConfig Editor Pingpong display fixed
+* In SubConfig Editor Basic display fixed
+
+
 **[GUI] v1.4.0-beta-3**
 * Added new settings to the main-config and sub-config
 * Added auth-config editor!
