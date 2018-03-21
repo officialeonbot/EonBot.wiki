@@ -9,6 +9,7 @@ When the EMA of the current candle is above the EMA of the previous candle an up
 When the EMA of the current candle is below the EMA of the previous candle a downtrend is confirmed. 
 
 Let's go into detail and explore what this all means, including an actual example of how this worked in a live trade. 
+</br>
 
 # Things to Understand FIRST
 
