@@ -94,5 +94,34 @@ The sell: The trend watcher sees a downtrending EMA and the current price is abo
 
 ![](https://image.ibb.co/iyvjVH/Trend_Buy_Sell_example.jpg)
 
+# Trade examples in progress
+
+The following trades are running on livestream for testing purposes and will be updated to the wiki once complete, including logs, so that you are able to see the full process from start to finish.
+
+Spark Buy / Spark Sell / Trends = ICX
+
+Spark Buy / Basic Sell / Trends = TRX
+
+Basic Buy / Basic Sell / Trends = NEO
+
+Basic Buy / Spark Sell / Trends = BNB
+
+
+Spark Buy / Spark Sell / Trends + Dynamic = ETH
+
+Spark Buy / Basic Sell / Trends + Dynamic = LTC
+
+Basic Buy / Basic Sell / Trends + Dynamic = VEN
+
+Basic Buy / Spark Sell / Trends + Dynamic = EOS
+
+
+Spark Buy / Spark Sell / Dynamic = NANO
+
+Spark Buy / Basic Sell / Dynamic = XEM
+
+Basic Buy / Basic Sell / Dynamic = XLM
+
+Basic Buy / Spark Sell / Dynamic = NCASH
 
 
