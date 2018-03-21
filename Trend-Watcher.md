@@ -22,9 +22,15 @@ Let's go into detail and explore what this all means, including an actual exampl
 
 * Exponential Moving Average: An EMA is similar to an SMA except it's calculation gives more weight to recent price action which makes it react faster to recent price changes.
 
+# Settings
+
+The Trend Watcher is based on your EMA setting in the bot's config. Here is where you set your EMA.
+
+![](https://image.ibb.co/hPKs0H/Trend_Settings.jpg)
+
 # Uptrend
 
-Let's look at how an uptrend is calculated. We'll discuss how to use trends later on in this tutorial. For now, we need to understand how it is built first.
+Let's look at how an uptrend is calculated. We'll discuss how to use trends later on in this tutorial. For now, we need to understand how it is built first. Here is an example.
 
 Coin: WABI
 
