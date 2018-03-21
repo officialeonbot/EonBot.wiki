@@ -44,7 +44,8 @@ Current price: .00009628
 
 **EMA Price: .0000957608**
 
-* An EMA 
+* An EMA is similar to an SMA except it's calculation gives more weight to recent price action.
+
 
 
 
