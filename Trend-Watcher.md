@@ -32,11 +32,11 @@ Current price: .00009628
 
 **SMA Price: .0000942205**
 
-*The simple moving average is calculated by adding up the closing prices of the last X periods, in this case 20 periods, and then dividing that number by 20 thus creating an average.
+* The simple moving average is calculated by adding up the closing prices of the last X periods, in this case 20 periods, and then dividing that number by 20 thus creating an average.
 
 **EMA Price: .0000957608**
 
-*An EMA 
+* An EMA 
 
 
 
