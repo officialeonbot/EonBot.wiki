@@ -1,4 +1,22 @@
-**[GUI]v1.4.0-beta-5
+**[BOT] v1.4.0-beta-4**
+* Setting to activate bot generated price to latest market price after open order cancel;
+* Setting that enables the bot to use market orders (i.e. use ask/bid prices to place orders);
+* Pairs latest cycle data is being sent to GUI;
+* Credentials now have separate config file - you can share your main and sub configs without any worry of exposing your private data!
+* More info is logged;
+* Better local orders saving (to extend GUI's info about orders);
+* Improved GUI remote control functionality - now it's possible to upload, download config files, check basic config info, control workflow, etc;
+* Improved Telegram module;
+
+
+**[BOT] v1.4.0**
+* Fixed missing currency pair when saving problem;
+* Setting to use ask/bid prices instead of last price (e.g. when checking if bot should buy/sell);
+* Improved logs printer;
+* Stable release;
+
+
+**[GUI]v1.4.0-beta-5**
 * Binance Time now sorts according to the sell date
 * Added 'Use ask/bid prices instead of last price' setting
 * Fixed files loading bug when path is changed
