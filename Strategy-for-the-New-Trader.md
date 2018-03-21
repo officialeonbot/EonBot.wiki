@@ -57,7 +57,7 @@ A: A few reasons. 15 min periods perform well on backtesting. This is because th
 
 Q: What amount per trade would you recommend?
 
-A: Whatever you're comfortable with. 10%-20$ of your total balance per trade is typical but I would use the minimum amount per trade possible until you feel comfortable.
+A: Whatever you're comfortable with. 10%-20% of your total balance per trade is typical but I would use the minimum amount per trade possible until you feel comfortable.
 
 Q: Can you combine DCA with this strategy?
 
