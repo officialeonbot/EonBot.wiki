@@ -38,7 +38,7 @@ Let's go into detail and explore what this all means, including an actual exampl
 
 The Trend Watcher is based on your EMA setting in the bot's config. Here is where you set your EMA.
 
-![](https://image.ibb.co/hPKs0H/Trend_Settings.jpg)
+![](https://image.ibb.co/koVZzc/Trend_Settings.jpg)
 
 Here is an example of a valid strategy setup which utilizes trends.
 
