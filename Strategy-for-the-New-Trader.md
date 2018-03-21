@@ -4,7 +4,7 @@ The honest answer is that any of the bot's strategies can be profitable on the r
 
 # The Settings
 
-Period: 3 mins (recommended 15 mins for new traders)
+Period: 15 minutes
 
 **Buy Strategy: SPARK**
 
@@ -12,7 +12,7 @@ Period: 3 mins (recommended 15 mins for new traders)
 
 * EMA Indicator: 5 period
 
-* Buying Price 1.75%
+* Buying Price 1%
 
 * Trends: ON
 
@@ -20,7 +20,7 @@ Period: 3 mins (recommended 15 mins for new traders)
 
 **Sell Strategy: Basic**
 
-* Minimum Profit Percentage: 0.85%
+* Minimum Profit Percentage: 1%
 
 * Trends: ON
 
