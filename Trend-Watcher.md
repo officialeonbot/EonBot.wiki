@@ -28,6 +28,10 @@ The Trend Watcher is based on your EMA setting in the bot's config. Here is wher
 
 ![](https://image.ibb.co/hPKs0H/Trend_Settings.jpg)
 
+Here is an example of a valid strategy setup which utilizes trends.
+
+![](https://image.ibb.co/fCm87x/Trend_Settings_2.jpg)
+
 # Uptrend
 
 Let's look at how an uptrend is calculated. We'll discuss how to use trends later on in this tutorial. For now, we need to understand how it is built first. Here is an example.
