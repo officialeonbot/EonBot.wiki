@@ -21,13 +21,21 @@ Let's go into detail and explore what this all means, including an actual exampl
 Here's an example of an uptrend as it happened. Here was the setup of my bot at the time of the uptrend.
 
 Coin: WABI
+
 Candle period: 30 minutes
+
 SMA: 20 period
+
 EMA: 5 period
+
 Buy Strategy: Spark at 1.2%
+
 Sell Strategy: Basic at .90%
+
 Trend Watcher: ON
+
 Dynamic Price: OFF
+
 Current price: .00009628
 
 **SMA Price: .0000942205**
