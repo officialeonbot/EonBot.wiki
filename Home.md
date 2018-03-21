@@ -19,14 +19,10 @@ A Changelog is available here in the wiki - https://goo.gl/CZzQz3
  <br />
 
 ### How to Purchase EonBot
-To purchase a license for EonBot contact any of the core team members in Discord and provide them with your email address and Discord name.
 
-* @EonJames #7777
+Check out the link below for details!
 
-* @DevDavid #5817
-
-* @jukeBoxHero #6492
-
+https://github.com/officialeonbot/EonBot/wiki/Purchasing-EonBot-and-Licensing
 
 
 
