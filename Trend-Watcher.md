@@ -80,7 +80,7 @@ As we can see in the pic below the EMA price is higher than the SMA price. This 
 
 # Downtrend
 
-Using the same coin example and setup above, we now see that the EMA has moved below the SMA and thus a downtrend has been confirmed.
+Using the same coin example and setup above, we now see that the EMA of the current candle is lower than the EMA of the previous candle and thus a downtrend has been confirmed.
 
 **SMA Price: .000095072**
 
