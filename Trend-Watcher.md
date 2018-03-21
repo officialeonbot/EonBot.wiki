@@ -16,6 +16,26 @@ Let's go into detail and explore what this all means, including an actual exampl
 * Spark (https://github.com/officialeonbot/EonBot/wiki/Trading-Strategies---Spark)
 * Exponential and Simple Moving Averages (EMA and SMA) (link coming soon)
 
-# Settings that impact trends
+# Uptrend
+
+Here's an example of an uptrend as it happened. Here was the setup of my bot at the time of the uptrend.
+
+Coin: WABI
+Candle period: 30 minutes
+SMA: 20 period
+EMA: 5 period
+Buy Strategy: Spark at 1.2%
+Sell Strategy: Basic at .90%
+Trend Watcher: ON
+Dynamic Price: OFF
+Current price: .00009628
+
+**SMA Price: .0000942205**
+*The simple moving average is calculated by adding up the closing prices of the last X periods, in this case 20 periods, and then dividing that number by 20 thus creating an average.
+
+**EMA Price: .0000957608**
+*An EMA 
+
+
 
 
