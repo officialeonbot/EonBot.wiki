@@ -8,7 +8,9 @@ Period: 3 mins (recommended 15 mins for new traders)
 
 **Buy Strategy: SPARK**
 
-* Spark Base Indicator: EMA (20 Period)
+* Spark Base Indicator: SMA (20 Period)
+
+* EMA Indicator: 5 period
 
 * Buying Price 1.75%
 
