@@ -24,7 +24,7 @@ Let's go into detail and explore what this all means, including an actual exampl
 
 # Uptrend
 
-Here's an example of an uptrend as it happened. Here was the setup of my bot at the time of the uptrend.
+Let's look at how an uptrend is calculated. We'll discuss how to use trends later on in this tutorial. For now, we need to understand how it is built first.
 
 Coin: WABI
 
@@ -52,9 +52,11 @@ Current price: .00009628
 
 * Orange line in the pic below.
 
-As we can see in the pic below the EMA price is higher than the SMA price. This is used as confirmation of an uptrend.
+As we can see in the pic below the EMA price is higher than the SMA price. This is used as confirmation of an uptrend. The way to think about this is that the weighted average of the most recent price action is greater then the weighted average of the price action overall. 
 
 ![](https://image.ibb.co/e80jVH/Uptrend.jpg)
+
+
 
 # Downtrend
 
