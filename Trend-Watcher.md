@@ -2,11 +2,21 @@
 
 One of the most exciting aspects of Eonbot is that, in Basic and Spark strategies, we have the option to compliment those strategies with a Trend Watcher! **The goal of this setting is to help you trade only once a trend has been confirmed.** 
 
+
+**Trends, when combined with price action and the proper strategy, can result in buys BELOW the percentage you've set and sells ABOVE the profit margin percentage you've set. This makes the Trend Watcher a powerful trading tool.**
+
+
+This tutorial will review how trends are determined and then how we will use them in our trading.
+
+
 For confirmation of a trend the bot reviews the Exponential Moving Average (EMA) length you've set in your bot's configuration. 
+
 
 When the EMA of the current candle is above the EMA of the previous candle an uptrend is confirmed.
 
+
 When the EMA of the current candle is below the EMA of the previous candle a downtrend is confirmed. 
+
 
 Let's go into detail and explore what this all means, including an actual example of how this works in live trading. 
 
