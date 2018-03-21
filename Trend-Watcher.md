@@ -66,5 +66,29 @@ Using the same coin example and setup above, we now see that the EMA has moved b
 
 ![](https://image.ibb.co/kC8zxx/Downtrend.jpg)
 
+# Trade Example
+
+This is a work in progress. I currently have a series of trades which are setup to provide specific examples of how this functions in live trading. Once the trades are complete I will upload the logs and pics showing the exact points the trades were made.
+
+In the meantime here is a mock trade showing how this would work under the following conditions.
+
+Coin: WABI
+
+Candle period: 30 minutes
+
+SMA: 20 period
+
+EMA: 5 period
+
+Buy Strategy: Spark at 1.2%
+
+Sell Strategy: Basic at .90%
+
+Trend Watcher: ON
+
+Dynamic Price: OFF
+
+![](https://image.ibb.co/iyvjVH/Trend_Buy_Sell_example.jpg)
+
 
 
