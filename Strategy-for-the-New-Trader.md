@@ -26,13 +26,7 @@ Period: 15 minutes
 
 
 # Real Life Example
-See the comments on the chart below. The bot buys VEN/BTC at 0.00039384 and then sells at 0.00041087 for a 4.3% gain.  Yes, a *4.3% gain* when the sell % was only set to 0.85%. This is the power of the trend watcher in action. It rode the price up and then sold on a reversal.
-
-![](https://www.tradingview.com/x/Qgjas9tZ/)
-
-Note: Ignore the NEO buy inbetween. ;)
-
-![](https://image.ibb.co/nDUYyS/Screenshot_20180304_224511.jpg)
+System was updated on 03/20/18. A new example will be coming soon!
 
 
 
@@ -63,7 +57,7 @@ Q: Can you combine DCA with this strategy?
 
 A: Hopefully you don't need to but yes this is a perfect combination of strategies. You are already buying below the EMA and so it is unlikely you would need to move through more than 2-3 DCA levels before a profitable sale is made. Check out the DCA/Bag Buster section of the wiki for recommended settings.
 
-Q: How would I modify this strategy to get more trades per day? Wouldn't I get more trades at 1% below EMA? 
+Q: How would I modify this strategy to get more trades per day? Wouldn't I get more trades at lower percentgages? 
 
 A: Sure but then you also open yourself up to more risk and you'll need the sells to go consistently above 1.5% to really profit (on average) or your profit will be eaten up by fees. Personally I'd rather have 1-3 high-probability trades at higher buy amounts than 4-7 lower-probability trades. Look at the chart above as an example of this. If I had the buy set at 1% I would have likely ended up with a bag I would have had to DCA my way out of. Would I have been able to DCA into a profitable trade? Yes. But it would have taken longer to get to a profitable position. Patience is a virtue.
   
