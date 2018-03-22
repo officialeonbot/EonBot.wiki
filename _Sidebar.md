@@ -37,7 +37,7 @@
 
 ## **Resources**
 * [Community Resources](https://github.com/defvader/EonBot/wiki/Community-Resources)
-* [FireDragon's Profit Tracker]()
+* [FireDragon's Profit Tracker](https://github.com/officialeonbot/EonBot/wiki/FireDragon's-Profit-Tracker)
 
 ## **Helpful Items**
 * [Linux - Creating a non-root user](https://github.com/officialeonbot/EonBot/wiki/Creating-a-non-root-user-in-Linux)
