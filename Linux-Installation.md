@@ -24,7 +24,7 @@ I recommend that you update your system before proceeding. You do this by enteri
 
 Install all recommended packages. 
 
-Next we will uninstall unzip which we will use later to unzip or bot files. Execute the following command in Terminal:
+Next we will install unzip which we will use later to unzip or bot files. Execute the following command in Terminal:
 _**sudo apt-get install unzip**_
 
 # **Step 3: Connect to your VPS via VNC**
