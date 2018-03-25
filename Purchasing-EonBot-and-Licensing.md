@@ -2,7 +2,7 @@
 
 To purchase a license for EonBot contact any of the core team members in Discord at https://discord.gg/emUevBu
 
-* @EonJames #2622
+* @EonJames #7777
 * @DevDavid #5817
 * @jukeBoxHero #6492
 
