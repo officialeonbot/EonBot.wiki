@@ -96,7 +96,7 @@ Hold down the SHIFT key and then right click inside the folder. Inside the menu,
 
 Enter the exact name of your executable into the command window. If your Windows system is using Power Shell you will enter ./ prior to the executable name. For clarification here is an example...
 
-Command window: eonbot-v1.4.0-beta-3-windows-amd64.exe
+Command window: eonbot-v1.4.0-beta-3-windows-amd64
 
 Power Shell: ./eonbot-v1.4.0-beta-3-windows-amd64.exe
 
