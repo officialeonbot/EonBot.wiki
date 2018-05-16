@@ -12,8 +12,6 @@ This tutorial was written from the perspective of a new user who is setting up E
 
 **APP SETTINGS - REFRESH INFO DELAY:** Select the interval that you want your GUI to refresh at. The lower the rate the more calls your API will make to your exchange. Please keep this in mind as some exchanges have limits on this. I have mine set to 300 (5 minutes).
 
-NOTE: As of the writing of this wiki (02/18/18) Binance's api does not send trading history and thus this feature does not work with Binance. We expect a solution soon.
-
 ![](https://image.ibb.co/jCJQfx/GUI_APP_SETTINGS.jpg)
 
 # SECTION: MAIN CONFIG EDITOR
